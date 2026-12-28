@@ -32,7 +32,7 @@ Todo está escrito a mano en `index.html`. Si cambia alguno, buscalo con
 
 | Dato | Cómo buscarlo | Veces |
 |---|---|---|
-| WhatsApp (link) | `wa.me/5491127149770` | 5 |
+| WhatsApp (link) | `wa.me/5491127149770` | 6 |
 | Teléfono (link para llamar) | `tel:+5491127149770` | 2 |
 | Teléfono (texto visible) | `11 2714-9770` | 3 |
 | Instagram | `closer_peluqueria` | 6 |
@@ -40,12 +40,20 @@ Todo está escrito a mano en `index.html`. Si cambia alguno, buscalo con
 | Horario largo | `10:00 a 19:30` | 2 |
 | Horario corto | `10:00 a 17:00` | 2 |
 
-Si cambia la **dirección**, acordate del mapa: lleva la dirección escrita
-adentro del `src` del `iframe`, en la sección "Adentro".
+Si cambia la **dirección**, buscar `Gorriti 4735` no alcanza. Revisá también:
+
+- El mapa: lleva la dirección escrita adentro del `src` del `iframe`, en la
+  sección "Adentro".
+- El link "Verlas en Google", en la sección "Reseñas": la lleva escrita como
+  `Gorriti+4735`.
+- El texto de "Adentro", que nombra la calle sin número ("Un local a la calle
+  en Gorriti").
 
 El mensaje que ya viene escrito cuando alguien abre el WhatsApp es
-*"Hola Closer, quiero pedir un turno"*. Está en la parte `?text=` de los
-links: si lo cambiás, cambialo en los 5.
+*"Hola Closer, quiero pedir un turno"*. Está en la parte `?text=` de 5 de los
+6 links: si lo cambiás, cambialo en los 5. El otro, "Consultar antes de
+reservar" (en "Servicios"), lleva a propósito un mensaje distinto: *"Hola
+Closer, quería consultar un precio antes de reservar"*.
 
 ### Los horarios que están publicados
 
@@ -153,11 +161,12 @@ es una reconstrucción. Si aparece el original del diseñador —un `.ai`, `.eps
 `.svg`—, reemplazá ese archivo con el mismo nombre y no hay que tocar nada más.
 
 Lo que sí tiene que cumplir el archivo: **SVG, fondo transparente y el dibujo
-en negro**. El pie lo invierte por CSS para que se lea claro sobre el marrón.
+en negro**. El pie lo invierte por CSS para que se lea claro sobre el marrón;
+la cabecera lo muestra en su negro original.
 
-El símbolo aparece **una sola vez en toda la página, en el pie**. Arriba va el
-wordmark tipográfico "Closer Peluquería", con las dos palabras del mismo tamaño
-y el mismo formato: es texto, no una imagen.
+El símbolo aparece **dos veces: en la cabecera y en el pie**. Arriba va a la
+izquierda del wordmark tipográfico "Closer Peluquería", con las dos palabras
+del mismo tamaño y el mismo formato: eso es texto, no una imagen.
 
 `assets/img/favicon.svg` es el iconito de la pestaña y lleva **sólo la C**, sin
 la tijera: a 32 píxeles la tijera se convierte en una mancha.
@@ -238,11 +247,11 @@ sirve cuando el orden significa algo —un proceso, una cronología—, y acá n
 son seis servicios simultáneos y tres valores simultáneos. Numerarlos sería
 decorar.
 
-**El botón de contacto.** Es el elemento más importante y por eso aparece tres
-veces: arriba de todo, en la sección "Turnos" y en el cierre. En celulares hay
-además una barra fija abajo que aparece apenas se pasa el inicio. El del cierre
-va en rosa sobre el marrón, que es el único lugar donde el acento suave se usa
-en grande.
+**El botón de contacto.** Es el elemento más importante y por eso WhatsApp está
+en la cabecera, en el inicio, en "Servicios" (el de consulta), en "Turnos" y en
+el cierre. En celulares el de la cabecera se oculta, y hay una barra fija abajo
+que aparece apenas se pasa el inicio. El del cierre va en rosa sobre el marrón,
+que es el único lugar donde el acento suave se usa en grande.
 
 **Accesibilidad.** La página se puede recorrer entera con el teclado (el foco se
 ve), todas las fotos tienen texto alternativo, el contraste de todo el texto
