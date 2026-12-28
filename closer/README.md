@@ -48,6 +48,7 @@ Si cambia la **dirección**, buscar `Gorriti 4735` no alcanza. Revisá también:
   `Gorriti+4735`.
 - El texto de "Adentro", que nombra la calle sin número ("Un local a la calle
   en Gorriti").
+- La imagen para compartir, `og.jpg`, que la lleva dibujada.
 
 El mensaje que ya viene escrito cuando alguien abre el WhatsApp es
 *"Hola Closer, quiero pedir un turno"*. Está en la parte `?text=` de 5 de los
@@ -147,6 +148,16 @@ Son todas verticales porque el material real de una peluquería es el retrato:
 una foto apaisada corta el pelo justo donde se ve el trabajo. La del salón
 también, porque muestra el local a lo largo.
 
+### La imagen para compartir
+
+`assets/img/og.jpg` es la que aparece cuando alguien manda el link por WhatsApp
+o redes. Mide 1200 × 630 px y lleva el logo, la frase del inicio, la dirección
+y la foto `trabajo-3.jpg`. **Es una imagen armada, no se actualiza sola**: si
+cambia la dirección del salón o la frase, hay que rehacerla.
+
+En el `<head>` va con la dirección web completa. **Si cambia el dominio, hay que
+cambiarla ahí**, o la imagen deja de aparecer.
+
 ### Si las fotos vienen del iPhone
 
 Las fotos del iPhone salen en **HEIC**, y **ningún navegador las muestra**. Hay
@@ -174,13 +185,11 @@ la tijera: a 32 píxeles la tijera se convierte en una mancha.
 
 ## Qué quedó pendiente
 
-Los dos primeros están marcados en el `index.html` con un comentario que
-empieza con `TODO`, así se encuentran rápido. El resto está anotado sólo acá:
+El primero está marcado en el `index.html` con un comentario que empieza con
+`TODO`, así se encuentra rápido. El resto está anotado sólo acá:
 
 - [ ] **Fecha de actualización de los precios.** Conviene mostrarla, para que
       nadie llegue con una lista vieja.
-- [ ] **Imagen para compartir** (`og:image`): una foto de 1200 × 630 px
-      guardada como `assets/img/og.jpg`, y descomentar la línea del `<head>`.
 - [ ] **El logo original**, si existe: hoy está la reconstrucción vectorial.
 - [ ] **Las 5 fotos nuevas** (`nueva-1` a `nueva-5`). Van en
       `closer/assets/img/nuevas/`. Cuando estén: `nueva-1` reemplaza la del
