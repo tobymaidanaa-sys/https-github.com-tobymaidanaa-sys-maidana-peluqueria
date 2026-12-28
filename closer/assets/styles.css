@@ -572,7 +572,7 @@ a:focus-visible, iframe:focus-visible{
 
 /* ============================================================
    CIERRE + PIE — un solo bloque oscuro. Acá va el símbolo,
-   una sola vez en toda la página.
+   que también está en la cabecera.
    ============================================================ */
 .pie{
   background: var(--cacao-hondo);
