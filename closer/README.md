@@ -133,10 +133,11 @@ orden es simplemente el del HTML.
 | `trabajo-9.jpg` | Galería (3B) | Corte en media melena con rulos |
 | `salon.jpg` | Sección "Adentro" | El local |
 
-Van todas **verticales**: 900 × 1200 px las de la galería, 1000 × 1333 px las
-dos destacadas. No hace falta recortarlas a medida: la página las encuadra
-sola con `object-fit`. Si una queda mal encuadrada, se ajusta el
-`object-position` de esa sección en el `styles.css`.
+Van todas **verticales**, de 900 × 1200 px. Las únicas distintas son `hero.jpg` y
+`nosotros.jpg`, de 1000 × 1333 px, que es la misma proporción. No hace falta
+recortarlas a medida: la página las encuadra sola con `object-fit`. Si una
+queda mal encuadrada, se ajusta el `object-position` de esa sección en el
+`styles.css`.
 
 Si cambiás una foto, cambiá también su texto alternativo (el `alt=` en el
 `index.html`), que describe lo que se ve para quien no puede verla. **Un `alt`
@@ -173,8 +174,8 @@ la tijera: a 32 píxeles la tijera se convierte en una mancha.
 
 ## Qué quedó pendiente
 
-Están marcados en el `index.html` con el comentario `<!-- TODO -->`, así se
-encuentran rápido:
+Los dos primeros están marcados en el `index.html` con un comentario que
+empieza con `TODO`, así se encuentran rápido. El resto está anotado sólo acá:
 
 - [ ] **Fecha de actualización de los precios.** Conviene mostrarla, para que
       nadie llegue con una lista vieja.
@@ -185,8 +186,6 @@ encuentran rápido:
       `closer/assets/img/nuevas/`. Cuando estén: `nueva-1` reemplaza la del
       espejo del inicio, y `nueva-2` a `nueva-5` entran en la galería
       siguiendo la regla de arriba. Se convierten a WebP antes de subirlas.
-- [ ] **Una foto del interior para "Adentro"**, al lado del mapa. Tiene que ser
-      del local, no un retrato: las cinco nuevas son todas de clientas.
 
 ## Las reseñas
 
@@ -244,8 +243,7 @@ un tercero, y funciona con doble clic aunque no haya internet.
 
 **Sin numerar.** Los servicios y los valores no llevan `01 / 02 / 03`. Numerar
 sirve cuando el orden significa algo —un proceso, una cronología—, y acá no:
-son seis servicios simultáneos y tres valores simultáneos. Numerarlos sería
-decorar.
+los servicios y los valores son simultáneos. Numerarlos sería decorar.
 
 **El botón de contacto.** Es el elemento más importante y por eso WhatsApp está
 en la cabecera, en el inicio, en "Servicios" (el de consulta), en "Turnos" y en
