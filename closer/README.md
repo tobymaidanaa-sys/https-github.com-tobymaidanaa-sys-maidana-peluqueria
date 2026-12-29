@@ -124,7 +124,10 @@ Si cambiás una foto, cambiá también su texto alternativo (el `alt=` en el
 `index.html`), que describe lo que se ve para quien no puede verla. **Un `alt`
 que no coincide con la foto es peor que no tenerlo**, porque engaña.
 
-Son todas verticales porque el material real de una peluquería es el retrato:
+La de Mary, `mary.jpg`, es la excepción: cuadrada, de 1000 × 1000, porque se
+recorta en círculo. La cara tiene que quedar al centro.
+
+Las demás son todas verticales porque el material real de una peluquería es el retrato:
 una foto apaisada corta el pelo justo donde se ve el trabajo. La del salón
 también, porque muestra el local a lo largo.
 
@@ -160,7 +163,7 @@ es una reconstrucción. Si aparece el original del diseñador —un `.ai`, `.eps
 
 Lo que sí tiene que cumplir el archivo: **SVG, fondo transparente y el dibujo
 en negro**. Aparece en el pie, donde el CSS lo invierte para que se lea claro
-sobre el negro, y por ahora también en el círculo de Mary. En el encabezado va sólo el nombre, que es texto.
+sobre el negro. En el encabezado va sólo el nombre, que es texto.
 
 `assets/img/favicon.svg` es el iconito de la pestaña y lleva **sólo la C**, sin
 la tijera: a 32 píxeles la tijera se convierte en una mancha.
@@ -170,8 +173,6 @@ la tijera: a 32 píxeles la tijera se convierte en una mancha.
 - [ ] **Fecha de actualización de los precios.** Conviene mostrarla, para que
       nadie llegue con una lista vieja.
 - [ ] **El logo original**, si existe: hoy está la reconstrucción vectorial.
-- [ ] **La foto de Mary.** El círculo de "Quién te atiende" lleva el logo hasta
-      que esté. El comentario `TODO` del `index.html` dice cómo ponerla.
 
 ## Las reseñas
 

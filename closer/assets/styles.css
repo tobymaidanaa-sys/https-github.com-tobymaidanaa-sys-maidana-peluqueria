@@ -169,8 +169,7 @@ a:focus-visible, iframe:focus-visible, summary:focus-visible{
   width: 100%; height: 100%; overflow: hidden;
   border-radius: 50%; background: #E3DFD6;
 }
-.mary__foto > div > img:not(.mary__logo){ width: 100%; height: 100%; object-fit: cover; }
-.mary__logo{ width: 44%; height: auto; }
+.mary__foto > div > img{ width: 100%; height: 100%; object-fit: cover; }
 /* El aro fino que asoma detrás del círculo */
 .mary__foto::before{
   content: ""; position: absolute; inset: -4px -14px -14px 0;
