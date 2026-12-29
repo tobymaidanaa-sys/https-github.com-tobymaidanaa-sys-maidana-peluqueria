@@ -122,35 +122,17 @@ a:focus-visible, iframe:focus-visible, summary:focus-visible{
 }
 .foto{
   position: absolute; inset: 0; z-index: -2;
-  width: 100%; height: 100%; object-fit: cover; object-position: 40% 0;
+  width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%;
 }
-.portada::before{
-  content: ""; position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(0deg, rgba(41, 36, 31, .94) 12%, rgba(41, 36, 31, .8) 48%, rgba(41, 36, 31, 0) 74%),
-              linear-gradient(180deg, rgba(41, 36, 31, .6), rgba(41, 36, 31, 0) 18%);
-}
+.portada::before{ content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(41, 36, 31, .68); }
 .texto{
-  align-self: end; justify-self: center;
+  align-self: center; justify-self: center;
   display: grid; justify-items: center; gap: 26px;
-  padding: 120px var(--lado) 44px;
+  padding: 120px var(--lado) 72px;
 }
 .botones{ display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 10px; }
 .portada__ig{ padding: 24px var(--lado); border-top: 1px solid rgba(246, 245, 238, .22); }
 .portada__ig:hover{ color: var(--rosa); }
-
-@media (min-width: 900px){
-  .foto{ left: auto; right: 0; width: 58%; object-position: 50% 25%; }
-  .portada::before{
-    background: linear-gradient(90deg, var(--cafe) 42%, rgba(41, 36, 31, .5) 52%, rgba(41, 36, 31, 0) 64%),
-                linear-gradient(180deg, rgba(41, 36, 31, .6), rgba(41, 36, 31, 0) 18%),
-                linear-gradient(0deg, rgba(41, 36, 31, .7), rgba(41, 36, 31, 0) 16%);
-  }
-  .portada{ text-align: left; }
-  .texto{ align-self: center; justify-self: start; justify-items: start; width: 56%; padding-bottom: 72px; }
-  .texto h1{ max-width: 7.5em; }
-  .botones{ justify-content: flex-start; }
-  .portada__ig{ text-align: center; }
-}
 
 /* ---------- Misión ---------- */
 .mision, .servicios, .trabajos, .resenas, .turnos{ padding: var(--aire) var(--lado); }
@@ -308,21 +290,7 @@ figure{ margin: 0; overflow: hidden; aspect-ratio: 3/4; }
   .pie__abajo{ grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; gap: 24px; }
 }
 
-/* En celular los dos botones entran en un renglón: el texto queda más
-   abajo y no tapa la cara de la foto */
-@media (max-width: 699px){
-  .texto{ gap: 20px; padding-bottom: 32px; }
-  .texto .boton{ padding: 14px 16px; font-size: 11px; letter-spacing: .1em; }
-  .botones{ gap: 8px; margin-top: 4px; }
-}
-@media (max-width: 699px) and (max-height: 720px){
-  .texto{ gap: 14px; padding-bottom: 22px; }
-  .texto h1{ font-size: 38px; }
-  .sobre--tenue{ display: none; }
-  .portada__ig{ padding-block: 16px; }
-}
 @media (max-width: 359px){
-  .texto .boton{ padding-inline: 12px; letter-spacing: .06em; }
   .marca{ font-size: 14px; }
   .barra > .boton{ padding: 9px 12px; font-size: 10px; letter-spacing: .08em; }
 }
