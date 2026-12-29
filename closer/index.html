@@ -77,104 +77,122 @@
 <!-- Para quien navega con teclado: primer tab, salta el menú -->
 <a class="skip" href="#contenido">Ir al contenido</a>
 
-<!-- ENCABEZADO — transparente sobre la portada; al bajar se vuelve crema
-     (lo hace script.js). Queda fijo, así que "Reservar" está siempre a mano. -->
+<!-- ENCABEZADO — transparente sobre la portada; al bajar toma fondo (lo hace
+     script.js). El menú es un <details>: se abre aunque no haya JavaScript. -->
 <header class="barra" id="barra">
-  <a class="marca" href="#inicio">CLOSER PELUQUERÍA</a>
-  <nav aria-label="Secciones">
-    <a href="#servicios">SERVICIOS</a>
-    <a href="#trabajos">TRABAJOS</a>
-    <a href="#salon">EL SALÓN</a>
-    <a href="#turnos">TURNOS</a>
-  </nav>
-  <a class="barra__reservar" href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
-     target="_blank" rel="noopener">RESERVAR</a>
+  <details class="menu" id="menu">
+    <summary aria-label="Menú"><span></span></summary>
+    <nav aria-label="Secciones">
+      <a href="#servicios">Servicios</a>
+      <a href="#trabajos">Trabajos</a>
+      <a href="#salon">El salón</a>
+      <a href="#resenas">Reseñas</a>
+      <a href="#turnos">Turnos</a>
+    </nav>
+  </details>
+  <a class="marca" href="#inicio">CLOSER<br>PELUQUERÍA</a>
+  <a class="boton boton--linea boton--chico" href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
+     target="_blank" rel="noopener">Reservar</a>
 </header>
 
 <main id="contenido">
 
-  <!-- PORTADA — la foto es vertical: en pantallas anchas ocupa la derecha.
-       Con una foto horizontal, agregar la clase "horizontal" a la sección. -->
+  <!-- PORTADA — foto a pantalla completa con un velo oscuro. -->
   <section class="portada" id="inicio">
     <img class="foto" src="assets/img/hero.jpg" fetchpriority="high" width="1000" height="1333"
-               alt="Peinado de cola alta, tirante y pulido, visto de perfil, hecho en Closer Peluquería">
-    <div class="velo"></div>
+         alt="Peinado de cola alta, tirante y pulido, visto de perfil, hecho en Closer Peluquería">
     <div class="texto">
-      <span class="sobre">PELUQUERÍA · PALERMO SOHO</span>
-      <h1>Cabellos que reflejan tu mejor versión</h1>
-      <p>Mary Fernández atiende personalmente cada servicio. Sin modas ni estereotipos.</p>
+      <p class="sobre">Palermo Soho · Gorriti 4735</p>
+      <h1>Cabellos que reflejan <em>tu mejor versión.</em></h1>
+      <p class="sobre sobre--tenue">Cortes · Color · Alisados sin formol · Peinados · Maquillaje</p>
+      <div class="botones">
+        <a class="boton" href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
+           target="_blank" rel="noopener">Reservar turno</a>
+        <a class="boton boton--linea" href="#servicios">Ver servicios</a>
+      </div>
+    </div>
+    <a class="portada__ig" href="https://instagram.com/closer_peluqueria" target="_blank" rel="noopener">Seguinos en Instagram</a>
+  </section>
+
+
+  <!-- MISIÓN -->
+  <section class="mision" id="nosotros">
+    <p class="rotulo aparece"><span>Nuestra misión</span><span class="rotulo__der">Palermo Soho</span></p>
+    <div class="mision__in aparece">
+      <h2>Cuidamos la salud de tu cabello <em>con atención personal.</em></h2>
+      <div>
+        <p>
+          Closer Peluquería está dirigida por Mary Fernández, que atiende
+          personalmente cada servicio. El salón existe para acompañarte a
+          sentirte mejor con vos misma a través del cuidado y la salud de tu
+          cabello, sin seguir modas ni estereotipos.
+        </p>
+        <p>
+          Se trabaja sobre lo que tenés y sobre lo que querés, y se dice con
+          honestidad qué le conviene a tu pelo.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- IDENTIDAD — cada pilar se abre con el "+" y muestra su explicación. -->
+  <section class="pilares" id="identidad" aria-label="Cómo trabajamos">
+    <details>
+      <summary><span class="pilar__n">01</span><h3>Atención personal</h3></summary>
+      <p>
+        Cada servicio se hace con dedicación y sin apuro. El resultado se mira
+        de cerca, mechón por mechón, hasta que está.
+      </p>
+    </details>
+    <details>
+      <summary><span class="pilar__n">02</span><h3>Salud del cabello</h3></summary>
+      <p>
+        El estado del cabello manda por encima de la tendencia del momento. Si
+        algo no le va a hacer bien, te lo decimos antes de empezar.
+      </p>
+    </details>
+    <details>
+      <summary><span class="pilar__n">03</span><h3>Sin formol</h3></summary>
+      <p>El alisado, el shock de keratina y el botox se hacen sin formol.</p>
+    </details>
+    <details>
+      <summary><span class="pilar__n">04</span><h3>Con turno</h3></summary>
+      <p>
+        Hay una sola forma de reservar: con turno. El tuyo es tuyo, y alcanza
+        para conversar antes de decidir.
+      </p>
+    </details>
+  </section>
+
+
+  <!-- MARY — TODO: falta la foto de Mary. Mientras tanto el círculo lleva el
+       logo. Para ponerla, reemplazar el <img> por:
+       <img src="assets/img/mary.jpg" width="900" height="900" alt="Mary Fernández"> -->
+  <section class="mary" id="mary">
+    <div class="mary__foto aparece">
+      <div><img class="mary__logo" src="assets/img/logo.svg" alt="" width="150" height="90"></div>
+    </div>
+    <div class="mary__txt aparece">
+      <p class="sobre">Quién te atiende</p>
+      <h2>Mary <em>Fernández.</em></h2>
+      <p>
+        Atiende personalmente cada servicio, con Facu como asistente.
+        Valoramos que cada clienta se parezca a sí misma. El vínculo se
+        construye con confianza y cercanía, visita a visita.
+      </p>
       <a class="boton" href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
-         target="_blank" rel="noopener">RESERVAR TURNO</a>
+         target="_blank" rel="noopener">Reservar con Mary</a>
     </div>
-  </section>
-
-
-  <!-- NOSOTROS — todo el contenido lo confirmó el cliente. El título dice "una
-       sola persona" por quien hace el servicio, que es siempre Mary: Facu
-       asiste, no atiende. -->
-  <section class="nosotros" id="nosotros">
-    <div class="nosotros__txt aparece">
-      <span class="sobre">NOSOTROS</span>
-      <h2>Un salón, una sola persona en el espejo</h2>
-      <p class="destacado">
-        Closer Peluquería está dirigida por Mary Fernández, que atiende
-        personalmente cada servicio, con Facu como asistente.
-      </p>
-      <p>
-        El salón existe para acompañarte a sentirte mejor con vos misma a
-        través del cuidado y la salud de tu cabello. No se trabaja siguiendo
-        modas ni estereotipos: se trabaja sobre lo que tenés y sobre lo que
-        querés, y se dice con honestidad qué le conviene a tu pelo.
-      </p>
-      <p>
-        Por eso hay una sola forma de reservar: con turno. El tuyo es tuyo,
-        y alcanza para conversar antes de decidir.
-      </p>
-    </div>
-    <div class="marco aparece">
-      <img src="assets/img/trabajo-6.jpg" loading="lazy" width="900" height="1200"
-               alt="Corte mullet corto en pelo oscuro, con la textura natural a la vista, hecho en Closer">
-    </div>
-  </section>
-
-
-  <!-- IDENTIDAD — los valores, en las palabras del cliente. Sin numerar: no
-       son una secuencia, son tres cosas simultáneas. -->
-  <section class="identidad" id="identidad">
-    <span class="sobre">NUESTRA IDENTIDAD</span>
-    <h2 class="aparece">Cómo trabajamos</h2>
-    <ul class="valores">
-      <li class="aparece">
-        <h3>La salud primero</h3>
-        <p>
-          El estado del cabello manda por encima de la tendencia del momento.
-          Si algo no le va a hacer bien, te lo decimos antes de empezar.
-        </p>
-      </li>
-      <li class="aparece">
-        <h3>Atención al detalle</h3>
-        <p>
-          Cada servicio se hace con dedicación y sin apuro. El resultado se
-          mira de cerca, mechón por mechón, hasta que está.
-        </p>
-      </li>
-      <li class="aparece">
-        <h3>Autenticidad</h3>
-        <p>
-          Valoramos que cada clienta se parezca a sí misma. El vínculo se
-          construye con confianza y cercanía, visita a visita.
-        </p>
-      </li>
-    </ul>
   </section>
 
 
   <!-- SERVICIOS — la lista de precios vigente del salón. Los precios con
        asterisco son "a partir de". Se editan acá y en ningún otro lado. -->
   <section class="servicios" id="servicios">
-    <h2 class="aparece">Servicios y precios de peluquería</h2>
-    <div class="grilla">
-      <div class="bloque aparece">
+    <h2 class="aparece">Servicios <em>y precios</em></h2>
+    <div class="lista aparece">
+      <div class="bloque">
         <h3>Corte y lavado</h3>
         <ul>
           <li>Corte damas, secado incluido · <span class="precio">$&nbsp;56.800</span></li>
@@ -183,7 +201,7 @@
           <li>Lavado · <span class="precio">$&nbsp;16.000</span></li>
         </ul>
       </div>
-      <div class="bloque aparece">
+      <div class="bloque">
         <h3>Color</h3>
         <ul>
           <li>Con amoníaco, solo raíz · <span class="precio">$&nbsp;58.900*</span></li>
@@ -192,7 +210,7 @@
         </ul>
         <p class="bloque__nota">Color de raíz con Wella / Schwarzkopf.</p>
       </div>
-      <div class="bloque aparece">
+      <div class="bloque">
         <h3>Alisados</h3>
         <ul>
           <li>Alisado · <span class="precio">$&nbsp;90.000*</span></li>
@@ -201,8 +219,8 @@
         </ul>
         <p class="bloque__nota">Los tres, sin formol.</p>
       </div>
-      <div class="bloque claro aparece">
-        <h3>Máscaras</h3>
+      <div class="bloque">
+        <h3>Máscaras y ampollas</h3>
         <ul>
           <li>HairTherapy · <span class="precio">$&nbsp;29.900</span></li>
           <li>Framesi · <span class="precio">$&nbsp;43.900</span></li>
@@ -211,7 +229,7 @@
           <li>Ampollas · <span class="precio">$&nbsp;31.200</span></li>
         </ul>
       </div>
-      <div class="bloque claro aparece">
+      <div class="bloque">
         <h3>Peinados</h3>
         <ul>
           <li>Brushing · <span class="precio">$&nbsp;28.900*</span></li>
@@ -220,10 +238,10 @@
           <li>Maquillaje social · <span class="precio">$&nbsp;51.900</span></li>
         </ul>
       </div>
-      <div class="bloque consulta aparece">
+      <div class="bloque consulta">
         <p>¿No sabés qué necesita tu pelo?</p>
-        <a href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quer%C3%ADa%20consultar%20un%20precio%20antes%20de%20reservar"
-           target="_blank" rel="noopener">CONSULTAR</a>
+        <a class="boton boton--linea" href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quer%C3%ADa%20consultar%20un%20precio%20antes%20de%20reservar"
+           target="_blank" rel="noopener">Consultar</a>
       </div>
     </div>
     <p class="nota">* A partir de ese valor. Varía según la cantidad de producto que se utilice.</p>
@@ -232,7 +250,8 @@
 
   <!-- TRABAJOS — fotos reales del salón: ver la tabla del README. -->
   <section class="trabajos" id="trabajos">
-    <h2 class="aparece">Hecho en Closer</h2>
+    <p class="rotulo aparece"><span>Trabajos</span><span class="rotulo__der">Fotos del salón</span></p>
+    <h2 class="aparece">Hecho <em>en Closer</em></h2>
     <nav class="filtros" aria-label="Tipos de trabajo">
       <a href="#rubios">Rubios e iluminación</a>
       <a href="#castanos">Castaños y cobrizos</a>
@@ -284,8 +303,8 @@
                alt="Corte en media melena sobre pelo oscuro con rulos, hecho en Closer">
         </figure>
         <figure>
-          <img src="assets/img/nosotros.jpg" loading="lazy" width="1000" height="1333"
-               alt="Corte largo en capas sobre pelo castaño oscuro, con el movimiento marcado, hecho en Closer">
+          <img src="assets/img/trabajo-6.jpg" loading="lazy" width="900" height="1200"
+               alt="Corte mullet corto en pelo oscuro, con la textura natural a la vista, hecho en Closer">
         </figure>
       </div>
     </div>
@@ -303,7 +322,8 @@
                alt="Interior del salón de Closer: los puestos frente a los espejos con luz, hormigón a la vista y plantas colgantes">
     </div>
     <div class="datos aparece">
-      <h2>El salón</h2>
+      <p class="sobre">Dónde estamos</p>
+      <h2>El <em>salón</em></h2>
       <p>
         Un local a la calle en Gorriti, con hormigón a la vista, plantas
         colgando y los puestos alineados frente a los espejos. La luz es
@@ -316,7 +336,7 @@
         Jueves y domingo cerrado
       </p>
       <a class="boton" href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
-         target="_blank" rel="noopener">RESERVAR TURNO</a>
+         target="_blank" rel="noopener">Reservar turno</a>
     </div>
   </section>
 
@@ -325,9 +345,10 @@
        tipeo son de quien las escribió y se dejan como están.
        Para agregar una, se copia un <li class="resena"> entero. -->
   <section class="resenas" id="resenas">
-    <h2 class="aparece">Lo que dicen las clientas</h2>
-    <ul class="resenas__lista">
-      <li class="resena aparece">
+    <p class="rotulo aparece"><span>Reseñas</span><span class="rotulo__der">Google</span></p>
+    <h2 class="aparece">Lo que dicen <em>las clientas</em></h2>
+    <ul class="resenas__lista aparece">
+      <li class="resena">
         <p class="resena__estrellas" aria-label="5 de 5 estrellas">
           <span aria-hidden="true">★★★★★</span>
         </p>
@@ -339,7 +360,7 @@
           <span class="resena__cuando">Google · hace 2 meses</span>
         </footer>
       </li>
-      <li class="resena aparece">
+      <li class="resena">
         <p class="resena__estrellas" aria-label="5 de 5 estrellas">
           <span aria-hidden="true">★★★★★</span>
         </p>
@@ -351,7 +372,7 @@
           <span class="resena__cuando">Google · hace 2 meses</span>
         </footer>
       </li>
-      <li class="resena aparece">
+      <li class="resena">
         <p class="resena__estrellas" aria-label="5 de 5 estrellas">
           <span aria-hidden="true">★★★★★</span>
         </p>
@@ -363,7 +384,7 @@
           <span class="resena__cuando">Google · hace un año</span>
         </footer>
       </li>
-      <li class="resena aparece">
+      <li class="resena">
         <p class="resena__estrellas" aria-label="5 de 5 estrellas">
           <span aria-hidden="true">★★★★★</span>
         </p>
@@ -386,26 +407,27 @@
 
   <!-- TURNOS — la agenda online (Calendly), las vías de contacto y el mapa. -->
   <section class="turnos" id="turnos">
-    <h2 class="aparece">Cómo reservar</h2>
-    <div class="grilla grilla--vias">
-      <a class="bloque via via--fuerte aparece" href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
+    <p class="rotulo aparece"><span>Turnos</span><span class="rotulo__der">Gorriti 4735</span></p>
+    <h2 class="aparece">Cómo <em>reservar</em></h2>
+    <div class="grilla aparece">
+      <a class="via via--fuerte" href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
          target="_blank" rel="noopener">
         <span class="via__k">Atención personalizada</span>
         <span class="via__t">WhatsApp</span>
         <span>11 2714-9770</span>
       </a>
-      <a class="bloque via aparece" href="https://calendly.com/marita07-dta/30min"
+      <a class="via" href="https://calendly.com/marita07-dta/30min"
          target="_blank" rel="noopener">
         <span class="via__k">Elegí día y horario</span>
         <span class="via__t">Agenda online</span>
         <span>Reservá en Calendly</span>
       </a>
-      <a class="bloque claro via aparece" href="tel:+5491127149770">
+      <a class="via" href="tel:+5491127149770">
         <span class="via__k">Si preferís hablar</span>
         <span class="via__t">Teléfono</span>
         <span>11 2714-9770</span>
       </a>
-      <a class="bloque via aparece" href="https://instagram.com/closer_peluqueria"
+      <a class="via" href="https://instagram.com/closer_peluqueria"
          target="_blank" rel="noopener">
         <span class="via__k">Para ver más trabajos</span>
         <span class="via__t">Instagram</span>
@@ -425,9 +447,9 @@
 <!-- PIE — el logo es negro sobre transparente; el CSS lo invierte. -->
 <footer class="pie">
   <div class="cierre aparece">
-    <p class="cierre__t">Tu próximo corte<br>empieza con un mensaje.</p>
+    <p class="cierre__t">Tu próximo corte<br><em>empieza con un mensaje.</em></p>
     <a class="boton" href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
-       target="_blank" rel="noopener">ESCRIBINOS POR WHATSAPP</a>
+       target="_blank" rel="noopener">Escribinos por WhatsApp</a>
   </div>
   <div class="pie__abajo">
     <img class="pie__logo" src="assets/img/logo.svg" alt="" width="150" height="90">

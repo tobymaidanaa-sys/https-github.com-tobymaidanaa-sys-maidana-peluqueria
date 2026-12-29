@@ -2,7 +2,7 @@
 
 Una sola página, en HTML, CSS y JavaScript escritos a mano. No usa ningún
 programa raro ni necesita internet para funcionar: son unos pocos archivos,
-una carpeta de fotos y otra con la tipografía.
+una carpeta de fotos y otra con las tipografías.
 
 ```
 closer/
@@ -10,8 +10,8 @@ closer/
   assets/
     styles.css      cómo se ve
     script.js       lo poco que se mueve
-    fuentes.css     declara la tipografía
-    fuentes/        los archivos .woff2 de Jost y su licencia
+    fuentes.css     declara las tipografías
+    fuentes/        los .woff2 de Instrument Serif y Manrope, y sus licencias
     img/            las fotos, el logo y el favicon
   robots.txt        le dice a Google que puede leer la página
   sitemap.xml       le pasa a Google la dirección de la página
@@ -34,13 +34,13 @@ Todo está escrito a mano en `index.html`. Si cambia alguno, buscalo con
 
 | Dato | Cómo buscarlo | Veces |
 |---|---|---|
-| WhatsApp (link) | `wa.me/5491127149770` | 6 |
+| WhatsApp (link) | `wa.me/5491127149770` | 7 |
 | Agenda online (link) | `calendly.com/marita07-dta` | 1 |
 | Teléfono (link para llamar) | `tel:+5491127149770` | 2 |
 | Teléfono (datos para Google) | `"telephone"` | 1 |
 | Teléfono (texto visible) | `11 2714-9770` | 3 |
-| Instagram | `closer_peluqueria` | 7 |
-| Dirección | `Gorriti 4735` | 6 |
+| Instagram | `closer_peluqueria` | 8 |
+| Dirección | `Gorriti 4735` | 8 |
 | Horario largo | `10:00 a 19:30` | 2 |
 | Horario corto | `10:00 a 17:00` | 2 |
 
@@ -55,8 +55,8 @@ Si cambia la **dirección**, buscar `Gorriti 4735` no alcanza. Revisá también:
 - La imagen para compartir, `og.jpg`, que la lleva dibujada.
 
 El mensaje que ya viene escrito cuando alguien abre el WhatsApp es
-*"Hola Closer, quiero pedir un turno"*. Está en la parte `?text=` de 5 de los
-6 links: si lo cambiás, cambialo en los 5. El otro, "Consultar" (en
+*"Hola Closer, quiero pedir un turno"*. Está en la parte `?text=` de 6 de los
+7 links: si lo cambiás, cambialo en los 6. El otro, "Consultar" (en
 "Servicios"), lleva a propósito un mensaje distinto: *"Hola Closer, quería
 consultar un precio antes de reservar"*.
 
@@ -76,7 +76,7 @@ Aparecen en tres lugares: la sección "El salón", el pie y los datos para Googl
 
 Están en la sección "Servicios" del `index.html` y **no se guardan en ningún
 otro lado**: se editan ahí y listo. Son cinco bloques: Corte y lavado, Color,
-Alisados, Máscaras y Peinados.
+Alisados, Máscaras y ampollas, y Peinados.
 
 Cada renglón es así:
 
@@ -96,12 +96,11 @@ Están todas las fotos reales del salón. Para cambiar alguna, guardá la nueva
 
 ### El nombre del archivo no dice dónde aparece
 
-Guiate por esta tabla, no por el nombre. Cada foto aparece una sola vez.
+Guiate por esta tabla, no por el nombre. Ninguna se repite.
 
 | Archivo | Dónde aparece | Qué muestra hoy |
 |---|---|---|
 | `hero.jpg` | Portada | Peinado de cola alta, de perfil |
-| `trabajo-6.jpg` | Sección "Nosotros" | Corte mullet corto |
 | `trabajo-1.jpg` | Trabajos, rubios (1) | Balayage rubio sobre pelo largo |
 | `trabajo-2.jpg` | Trabajos, rubios (2) | Iluminación con contorno, ondas rubias |
 | `trabajo-5.jpg` | Trabajos, rubios (3) | Iluminación con contorno, rubio claro |
@@ -110,8 +109,9 @@ Guiate por esta tabla, no por el nombre. Cada foto aparece una sola vez.
 | `trabajo-3.jpg` | Trabajos, castaños (3) | Color cobrizo sobre rulos |
 | `trabajo-7.jpg` | Trabajos, cortes (1) | Corte largo en capas con reflejos |
 | `trabajo-9.jpg` | Trabajos, cortes (2) | Corte en media melena con rulos |
-| `nosotros.jpg` | Trabajos, cortes (3) | Corte largo en capas, castaño oscuro |
+| `trabajo-6.jpg` | Trabajos, cortes (3) | Corte mullet corto |
 | `salon.jpg` | Sección "El salón" | El local |
+| `nosotros.jpg` | No se usa por ahora | Corte largo en capas, castaño oscuro |
 
 Van todas **verticales**, de 900 × 1200 px. Las únicas distintas son `hero.jpg` y
 `nosotros.jpg`, de 1000 × 1333 px, que es la misma proporción. No hace falta
@@ -159,7 +159,7 @@ es una reconstrucción. Si aparece el original del diseñador —un `.ai`, `.eps
 
 Lo que sí tiene que cumplir el archivo: **SVG, fondo transparente y el dibujo
 en negro**. Aparece en el pie, donde el CSS lo invierte para que se lea claro
-sobre el café. En el encabezado va sólo el nombre, que es texto.
+sobre el negro, y por ahora también en el círculo de Mary. En el encabezado va sólo el nombre, que es texto.
 
 `assets/img/favicon.svg` es el iconito de la pestaña y lleva **sólo la C**, sin
 la tijera: a 32 píxeles la tijera se convierte en una mancha.
@@ -169,9 +169,10 @@ la tijera: a 32 píxeles la tijera se convierte en una mancha.
 - [ ] **Fecha de actualización de los precios.** Conviene mostrarla, para que
       nadie llegue con una lista vieja.
 - [ ] **El logo original**, si existe: hoy está la reconstrucción vectorial.
+- [ ] **La foto de Mary.** El círculo de "Quién te atiende" lleva el logo hasta
+      que esté. El comentario `TODO` del `index.html` dice cómo ponerla.
 - [ ] **Una foto horizontal para la portada.** La actual es vertical y en
-      computadora ocupa sólo la derecha. Con una horizontal, se agrega la clase
-      `horizontal` a la sección `portada` y ocupa todo el ancho.
+      computadora se ve muy ampliada.
 
 ## Las reseñas
 
@@ -190,27 +191,30 @@ solos no se leen bien.
 
 ## Las decisiones de diseño, por si alguien retoca esto más adelante
 
-**Color.** Están en `styles.css` como variables, arriba de todo:
+La primera mitad (portada, misión, pilares, Mary y servicios) sigue la maqueta
+que grabó el cliente en video. El resto conserva la disposición anterior con las
+mismas tipografías y colores.
 
-| Variable | Valor | Para qué |
-|---|---|---|
-| `--crema` | `#F6EFE6` | el fondo de la página |
-| `--cafe` | `#34251F` | texto, bloques y bandas oscuras |
-| `--cafe2` | `#4A362D` | el segundo tono de los bloques |
-| `--rosa` | `#E2BDB8` | botones, "Cómo trabajamos" y títulos sobre café |
-| `--gris` | `#6B5F58` | notas. No aclararlo: deja de cumplir contraste AA |
+**Color.** Están en `styles.css` como variables, arriba de todo. Las secciones
+son bandas planas que alternan `--arena`, `--claro`, `--cafe` y `--negro`. El
+rosa es acento: WhatsApp en "Turnos", la frase del cierre y los botones al pasar
+el mouse. El oro es para los rótulos: `--oro` sobre oscuro y `--oro-hondo` sobre
+claro, donde el otro no cumple el contraste mínimo.
 
-**Tipografía.** Una sola, *Jost*, en pesos livianos y con las letras separadas.
-Está **guardada en el proyecto**, no traída de Google Fonts: carga más rápido,
-no le pasa datos de las visitas a un tercero y funciona sin internet.
+**Tipografías.** *Instrument Serif* en los títulos, con la segunda parte en
+itálica, y *Manrope* en el resto. Están **guardadas en el proyecto**, no traídas
+de Google Fonts: carga más rápido, no le pasa datos de las visitas a un tercero
+y funciona sin internet.
 
-**Transiciones.** Todo lo que lleva la clase `aparece` entra subiendo cuando
-llega a la pantalla, una sola vez. Lo maneja `script.js`; sin JavaScript se ve
-todo fijo y completo. Si se agrega una sección, alcanza con ponerle esa clase.
+**Transiciones.** Nada se desplaza al bajar: lo que lleva la clase `aparece` se
+funde una sola vez al entrar en pantalla. Lo maneja `script.js`; sin JavaScript
+se ve todo completo.
 
-**El botón de contacto.** "Reservar" está en el encabezado, que queda fijo tanto
-en computadora como en celular, además de la portada, "El salón", "Turnos" y el
-cierre. "Turnos" suma la agenda online.
+**Menú y pilares.** Son `<details>`: abren y cierran aunque no haya JavaScript.
+
+**El botón de contacto.** "Reservar" está en el encabezado, que queda fijo en
+computadora y en celular, y se repite en la portada, Mary, "El salón", "Turnos" y
+el cierre. "Turnos" suma la agenda online.
 
 **Accesibilidad.** La página se recorre con el teclado (el foco se ve), todas las
 fotos tienen texto alternativo y, si alguien tiene activada la opción de "reducir
