@@ -40,7 +40,6 @@ Todo está escrito a mano en `index.html`. Si cambia alguno, buscalo con
 | Teléfono (texto visible) | `11 2714-9770` | 3 |
 | Instagram | `closer_peluqueria` | 7 |
 | Dirección | `Gorriti 4735` | 7 |
-| Horario del lunes | `10:00 a 19:00` | 2 |
 | Horario largo | `10:00 a 19:30` | 2 |
 | Horario corto | `10:00 a 17:00` | 2 |
 
@@ -64,13 +63,13 @@ Closer, quería consultar un precio antes de reservar"*.
 
 | Día | Horario |
 |---|---|
-| Lunes | 10:00 a 19:00 |
-| Martes, miércoles y viernes | 10:00 a 19:30 |
-| Jueves | 10:00 a 17:00 |
+| Lunes, martes, miércoles y viernes | 10:00 a 19:30 |
+| Jueves | Cerrado |
 | Sábado | 10:00 a 17:00 |
 | Domingo | Cerrado |
 
-Aparecen en dos lugares: la sección "Adentro" y el pie. Cambialos en los dos.
+Aparecen en tres lugares: la sección "Adentro", el pie y los datos para Google
+(`openingHoursSpecification`, en el `<head>`). Cambialos en los tres.
 
 ## Los precios
 
@@ -196,13 +195,11 @@ la tijera: a 32 píxeles la tijera se convierte en una mancha.
 
 ## Qué quedó pendiente
 
-Los dos primeros están marcados en el `index.html` con un comentario que empieza con
+El primero está marcado en el `index.html` con un comentario que empieza con
 `TODO`, así se encuentra rápido. El resto está anotado sólo acá:
 
 - [ ] **Fecha de actualización de los precios.** Conviene mostrarla, para que
       nadie llegue con una lista vieja.
-- [ ] **Los horarios en los datos para Google.** Faltan en el bloque
-      `application/ld+json` del `index.html` hasta que se confirmen.
 - [ ] **El logo original**, si existe: hoy está la reconstrucción vectorial.
 - [ ] **Las 5 fotos nuevas** (`nueva-1` a `nueva-5`). Van en
       `closer/assets/img/nuevas/`. Cuando estén: `nueva-1` reemplaza la del
