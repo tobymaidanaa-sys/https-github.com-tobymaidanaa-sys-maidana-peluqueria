@@ -100,7 +100,7 @@ Guiate por esta tabla, no por el nombre. Ninguna se repite.
 
 | Archivo | Dónde aparece | Qué muestra hoy |
 |---|---|---|
-| `portada.jpg` y `portada-chica.jpg` | Portada (la misma foto en dos tamaños) | Balayage rubio, de frente en el salón |
+| `hero.jpg` | Portada | Peinado de cola alta, de perfil |
 | `trabajo-1.jpg` | Trabajos, rubios (1) | Balayage rubio, de espaldas |
 | `trabajo-10.jpg` | Trabajos, rubios (2) | Balayage rubio dorado, de frente |
 | `trabajo-11.jpg` | Trabajos, rubios (3) | Iluminación con contorno claro |
@@ -114,10 +114,10 @@ Guiate por esta tabla, no por el nombre. Ninguna se repite.
 | `trabajo-6.jpg` | Trabajos, cortes (3) | Corte mullet corto |
 | `nosotros.jpg` | Trabajos, cortes (4) | Corte largo en capas, castaño oscuro |
 | `salon.jpg` | Sección "El salón" | El local |
-| `hero.jpg`, `trabajo-2.jpg`, `trabajo-3.jpg`, `trabajo-4.jpg` | No se usan por ahora | |
+| `trabajo-2.jpg`, `trabajo-3.jpg`, `trabajo-4.jpg` | No se usan por ahora | |
 
-Van todas **verticales**, en proporción 3:4: 900 × 1200 px las de Trabajos y
-1800 × 2400 px la de portada (más una copia de 1000 px para celulares). La
+Van todas **verticales**, en proporción 3:4: 900 × 1200 px, salvo `hero.jpg` y
+`nosotros.jpg`, de 1000 × 1333. La
 página las encuadra sola con `object-fit`.
 
 Si cambiás una foto, cambiá también su texto alternativo (el `alt=` en el
