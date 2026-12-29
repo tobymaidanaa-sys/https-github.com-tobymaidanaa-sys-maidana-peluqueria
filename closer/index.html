@@ -77,539 +77,370 @@
 <!-- Para quien navega con teclado: primer tab, salta el menú -->
 <a class="skip" href="#contenido">Ir al contenido</a>
 
-<!-- ============================================================
-     HEADER — el wordmark va con las dos palabras del mismo tamaño
-     y el mismo formato. A la izquierda va el símbolo (la C con la
-     tijera), que se repite al final de la página, en el pie.
-     ============================================================ -->
-<header class="cabecera" id="cabecera">
-  <div class="ancho cabecera__in">
-    <a class="marca" href="#inicio">
-      <img class="marca__logo" src="assets/img/logo.svg" alt="" width="67" height="40">
-      <span class="marca__txt">
-        <span class="marca__p">Closer</span>
-        <span class="marca__p">Peluquería</span>
-      </span>
-    </a>
-
-    <nav class="menu" aria-label="Secciones">
-      <a href="#servicios">Servicios</a>
-      <a href="#trabajos">Trabajos</a>
-      <a href="#salon">El salón</a>
-      <a href="#turnos">Turnos</a>
-    </nav>
-
-    <a class="boton boton--chico cabecera__cta"
-       href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
-       target="_blank" rel="noopener">Reservar turno</a>
-  </div>
+<!-- ENCABEZADO — transparente sobre la portada; al bajar se vuelve crema
+     (lo hace script.js). Queda fijo, así que "Reservar" está siempre a mano. -->
+<header class="barra" id="barra">
+  <a class="marca" href="#inicio">CLOSER PELUQUERÍA</a>
+  <nav aria-label="Secciones">
+    <a href="#servicios">SERVICIOS</a>
+    <a href="#trabajos">TRABAJOS</a>
+    <a href="#salon">EL SALÓN</a>
+    <a href="#turnos">TURNOS</a>
+  </nav>
+  <a class="barra__reservar" href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
+     target="_blank" rel="noopener">RESERVAR</a>
 </header>
 
 <main id="contenido">
 
-  <!-- ============================================================
-       HERO — el gesto de la página. La bio de Closer dice "cabellos
-       que REFLEJAN", así que el inicio es un espejo de salón: la foto
-       en arco, y a los costados las dos franjas de luz que tiene el
-       local de verdad. Al cargar, las luces se encienden. Es el único
-       momento animado; el resto de la página está quieto a propósito.
-       ============================================================ -->
-  <section class="hero" id="inicio">
-    <div class="ancho hero__in">
+  <!-- PORTADA — la foto es vertical: en pantallas anchas ocupa la derecha.
+       Con una foto horizontal, agregar la clase "horizontal" a la sección. -->
+  <section class="portada" id="inicio">
+    <img class="foto" src="assets/img/hero.jpg" fetchpriority="high" width="1000" height="1333"
+               alt="Peinado de cola alta, tirante y pulido, visto de perfil, hecho en Closer Peluquería">
+    <div class="velo"></div>
+    <div class="texto">
+      <span class="sobre">PELUQUERÍA · PALERMO SOHO</span>
+      <h1>Cabellos que reflejan tu mejor versión</h1>
+      <p>Mary Fernández atiende personalmente cada servicio. Sin modas ni estereotipos.</p>
+      <a class="boton" href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
+         target="_blank" rel="noopener">RESERVAR TURNO</a>
+    </div>
+  </section>
 
-      <div class="hero__txt">
-        <p class="volanta">Peluquería · Palermo Soho</p>
-        <h1 class="hero__h1">Cabellos que <em>reflejan</em> tu mejor versión</h1>
-        <p class="hero__bajada">
-          Mary Fernández atiende personalmente cada servicio. Sin modas ni
-          estereotipos: se trabaja sobre el cabello que tenés y sobre lo que
-          le hace bien.
+
+  <!-- NOSOTROS — todo el contenido lo confirmó el cliente. El título dice "una
+       sola persona" por quien hace el servicio, que es siempre Mary: Facu
+       asiste, no atiende. -->
+  <section class="nosotros" id="nosotros">
+    <div class="nosotros__txt aparece">
+      <span class="sobre">NOSOTROS</span>
+      <h2>Un salón, una sola persona en el espejo</h2>
+      <p class="destacado">
+        Closer Peluquería está dirigida por Mary Fernández, que atiende
+        personalmente cada servicio, con Facu como asistente.
+      </p>
+      <p>
+        El salón existe para acompañarte a sentirte mejor con vos misma a
+        través del cuidado y la salud de tu cabello. No se trabaja siguiendo
+        modas ni estereotipos: se trabaja sobre lo que tenés y sobre lo que
+        querés, y se dice con honestidad qué le conviene a tu pelo.
+      </p>
+      <p>
+        Por eso hay una sola forma de reservar: con turno. El tuyo es tuyo,
+        y alcanza para conversar antes de decidir.
+      </p>
+    </div>
+    <div class="marco aparece">
+      <img src="assets/img/trabajo-6.jpg" loading="lazy" width="900" height="1200"
+               alt="Corte mullet corto en pelo oscuro, con la textura natural a la vista, hecho en Closer">
+    </div>
+  </section>
+
+
+  <!-- IDENTIDAD — los valores, en las palabras del cliente. Sin numerar: no
+       son una secuencia, son tres cosas simultáneas. -->
+  <section class="identidad" id="identidad">
+    <span class="sobre">NUESTRA IDENTIDAD</span>
+    <h2 class="aparece">Cómo trabajamos</h2>
+    <ul class="valores">
+      <li class="aparece">
+        <h3>La salud primero</h3>
+        <p>
+          El estado del cabello manda por encima de la tendencia del momento.
+          Si algo no le va a hacer bien, te lo decimos antes de empezar.
         </p>
-        <a class="boton"
-           href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
-           target="_blank" rel="noopener">Reservar turno por WhatsApp</a>
-        <p class="hero__pie">Gorriti 4735 · Con turno reservado</p>
-      </div>
+      </li>
+      <li class="aparece">
+        <h3>Atención al detalle</h3>
+        <p>
+          Cada servicio se hace con dedicación y sin apuro. El resultado se
+          mira de cerca, mechón por mechón, hasta que está.
+        </p>
+      </li>
+      <li class="aparece">
+        <h3>Autenticidad</h3>
+        <p>
+          Valoramos que cada clienta se parezca a sí misma. El vínculo se
+          construye con confianza y cercanía, visita a visita.
+        </p>
+      </li>
+    </ul>
+  </section>
 
-      <div class="espejo">
-        <span class="espejo__luz espejo__luz--izq" aria-hidden="true"></span>
-        <span class="espejo__luz espejo__luz--der" aria-hidden="true"></span>
-        <figure class="espejo__marco">
-          <img src="assets/img/trabajo-3.jpg" width="900" height="1200"
+
+  <!-- SERVICIOS — la lista de precios vigente del salón. Los precios con
+       asterisco son "a partir de". Se editan acá y en ningún otro lado. -->
+  <section class="servicios" id="servicios">
+    <h2 class="aparece">Servicios y precios de peluquería</h2>
+    <div class="grilla">
+      <div class="bloque aparece">
+        <h3>Corte y lavado</h3>
+        <ul>
+          <li>Corte damas, secado incluido · <span class="precio">$&nbsp;56.800</span></li>
+          <li>Corte masculino · <span class="precio">$&nbsp;38.000</span></li>
+          <li>Corte niños · <span class="precio">$&nbsp;32.000</span></li>
+          <li>Lavado · <span class="precio">$&nbsp;16.000</span></li>
+        </ul>
+      </div>
+      <div class="bloque aparece">
+        <h3>Color</h3>
+        <ul>
+          <li>Con amoníaco, solo raíz · <span class="precio">$&nbsp;58.900*</span></li>
+          <li>Sin amoníaco, solo raíz · <span class="precio">$&nbsp;70.600*</span></li>
+          <li>Mechas, balayage e iluminación · <span class="precio">$&nbsp;220.000*</span></li>
+        </ul>
+        <p class="bloque__nota">Color de raíz con Wella / Schwarzkopf.</p>
+      </div>
+      <div class="bloque aparece">
+        <h3>Alisados</h3>
+        <ul>
+          <li>Alisado · <span class="precio">$&nbsp;90.000*</span></li>
+          <li>Shock de keratina · <span class="precio">$&nbsp;72.000*</span></li>
+          <li>Botox y cauterización · <span class="precio">$&nbsp;52.000</span></li>
+        </ul>
+        <p class="bloque__nota">Los tres, sin formol.</p>
+      </div>
+      <div class="bloque claro aparece">
+        <h3>Máscaras</h3>
+        <ul>
+          <li>HairTherapy · <span class="precio">$&nbsp;29.900</span></li>
+          <li>Framesi · <span class="precio">$&nbsp;43.900</span></li>
+          <li>L'Oréal · <span class="precio">$&nbsp;51.400</span></li>
+          <li>Davines · <span class="precio">$&nbsp;59.900</span></li>
+          <li>Ampollas · <span class="precio">$&nbsp;31.200</span></li>
+        </ul>
+      </div>
+      <div class="bloque claro aparece">
+        <h3>Peinados</h3>
+        <ul>
+          <li>Brushing · <span class="precio">$&nbsp;28.900*</span></li>
+          <li>Peinado suelto · <span class="precio">$&nbsp;51.900*</span></li>
+          <li>Peinado recogido · <span class="precio">$&nbsp;72.000*</span></li>
+          <li>Maquillaje social · <span class="precio">$&nbsp;51.900</span></li>
+        </ul>
+      </div>
+      <div class="bloque consulta aparece">
+        <p>¿No sabés qué necesita tu pelo?</p>
+        <a href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quer%C3%ADa%20consultar%20un%20precio%20antes%20de%20reservar"
+           target="_blank" rel="noopener">CONSULTAR</a>
+      </div>
+    </div>
+    <p class="nota">* A partir de ese valor. Varía según la cantidad de producto que se utilice.</p>
+  </section>
+
+
+  <!-- TRABAJOS — fotos reales del salón: ver la tabla del README. -->
+  <section class="trabajos" id="trabajos">
+    <h2 class="aparece">Hecho en Closer</h2>
+    <nav class="filtros" aria-label="Tipos de trabajo">
+      <a href="#rubios">Rubios e iluminación</a>
+      <a href="#castanos">Castaños y cobrizos</a>
+      <a href="#cortes">Cortes y forma</a>
+    </nav>
+    <div class="grupo aparece" id="rubios">
+      <h3>Rubios e iluminación</h3>
+      <div class="fotos">
+        <figure>
+          <img src="assets/img/trabajo-1.jpg" loading="lazy" width="900" height="1200"
+               alt="Color con balayage rubio sobre pelo largo ondulado, visto de espaldas, hecho en Closer">
+        </figure>
+        <figure>
+          <img src="assets/img/trabajo-2.jpg" loading="lazy" width="900" height="1200"
+               alt="Iluminación con contorno sobre ondas rubias, en media melena larga, hecho en Closer">
+        </figure>
+        <figure>
+          <img src="assets/img/trabajo-5.jpg" loading="lazy" width="900" height="1200"
+               alt="Iluminación con contorno en rubio claro, con la textura bien marcada, hecho en Closer">
+        </figure>
+      </div>
+    </div>
+    <div class="grupo aparece" id="castanos">
+      <h3>Castaños y cobrizos</h3>
+      <div class="fotos">
+        <figure>
+          <img src="assets/img/trabajo-4.jpg" loading="lazy" width="900" height="1200"
+               alt="Mechas con contorno sobre pelo largo castaño oscuro, hecho en Closer">
+        </figure>
+        <figure>
+          <img src="assets/img/trabajo-8.jpg" loading="lazy" width="900" height="1200"
+               alt="Pelo largo castaño con reflejos suaves, visto de espaldas en el salón, hecho en Closer">
+        </figure>
+        <figure>
+          <img src="assets/img/trabajo-3.jpg" loading="lazy" width="900" height="1200"
                alt="Color cobrizo sobre rulos definidos y voluminosos, hecho en Closer">
         </figure>
       </div>
-
     </div>
-  </section>
-
-
-  <!-- ============================================================
-       NOSOTROS — storytelling breve. Todo el contenido de esta sección lo
-       confirmó el cliente; no hay nada supuesto. El título dice "una sola
-       persona" por quien hace el servicio, que es siempre Mary: Facu asiste,
-       no atiende. Por eso está nombrado, para que nadie llegue y se encuentre
-       con alguien que la página no mencionó.
-       ============================================================ -->
-  <section class="seccion nosotros" id="nosotros">
-    <div class="ancho nosotros__in">
-      <div class="nosotros__col">
-        <div class="cabeza">
-          <p class="volanta">Nosotros</p>
-          <h2 class="h2">Un salón,<br>una sola persona<br>en el espejo</h2>
-        </div>
-
-        <div class="nosotros__txt">
-          <p class="destacado">
-            Closer Peluquería está dirigida por Mary Fernández, que atiende
-            personalmente cada servicio, con Facu como asistente.
-          </p>
-          <p>
-            El salón existe para acompañarte a sentirte mejor con vos misma a
-            través del cuidado y la salud de tu cabello. No se trabaja siguiendo
-            modas ni estereotipos: se trabaja sobre lo que tenés y sobre lo que
-            querés, y se dice con honestidad qué le conviene a tu pelo.
-          </p>
-          <p>
-            Por eso hay una sola forma de reservar: con turno. El tuyo es tuyo,
-            y alcanza para conversar antes de decidir.
-          </p>
-        </div>
-      </div>
-
-      <figure class="nosotros__foto">
-        <img src="assets/img/trabajo-6.jpg" width="900" height="1200" loading="lazy"
-             alt="Corte mullet corto en pelo oscuro, con la textura natural a la vista, hecho en Closer">
-      </figure>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       IDENTIDAD — los valores, en las palabras del cliente.
-       Sin numerar: no son una secuencia, son tres cosas simultáneas.
-       ============================================================ -->
-  <section class="seccion seccion--crema" id="identidad">
-    <div class="ancho">
-      <div class="cabeza cabeza--centro">
-        <p class="volanta">Nuestra identidad</p>
-        <h2 class="h2">Cómo trabajamos</h2>
-      </div>
-
-      <ul class="valores">
-        <li class="valor">
-          <h3 class="valor__t">La salud primero</h3>
-          <p>
-            El estado del cabello manda por encima de la tendencia del momento.
-            Si algo no le va a hacer bien, te lo decimos antes de empezar.
-          </p>
-        </li>
-        <li class="valor">
-          <h3 class="valor__t">Atención al detalle</h3>
-          <p>
-            Cada servicio se hace con dedicación y sin apuro. El resultado se
-            mira de cerca, mechón por mechón, hasta que está.
-          </p>
-        </li>
-        <li class="valor">
-          <h3 class="valor__t">Autenticidad</h3>
-          <p>
-            Valoramos que cada clienta se parezca a sí misma. El vínculo se
-            construye con confianza y cercanía, visita a visita.
-          </p>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       SERVICIOS — es la lista de precios real del salón, transcripta
-       tal cual del cartel: dos grupos, y los precios con asterisco son
-       "a partir de". Sin numerar y sin descripciones inventadas: cada
-       renglón dice lo que dice el cartel y nada más.
-       ============================================================ -->
-  <section class="seccion" id="servicios">
-    <div class="ancho">
-      <div class="cabeza">
-        <p class="volanta">Servicios</p>
-        <h2 class="h2">Servicios y precios de peluquería</h2>
-      </div>
-
-      <div class="carta">
-
-        <div class="carta__grupo">
-          <h3 class="carta__t">Servicios</h3>
-          <ul class="carta__lista">
-            <li class="renglon">
-              <span class="renglon__n">Corte damas <span class="renglon__ac">secado incluido</span></span>
-              <span class="renglon__p">$ 56.800</span>
-            </li>
-            <li class="renglon">
-              <span class="renglon__n">Corte masculino</span>
-              <span class="renglon__p">$ 38.000</span>
-            </li>
-            <li class="renglon">
-              <span class="renglon__n">Corte niños</span>
-              <span class="renglon__p">$ 32.000</span>
-            </li>
-            <li class="renglon">
-              <span class="renglon__n">Lavado</span>
-              <span class="renglon__p">$ 16.000</span>
-            </li>
-            <li class="renglon">
-              <span class="renglon__n">Ampollas</span>
-              <span class="renglon__p">$ 31.200</span>
-            </li>
-
-            <li class="renglon renglon--titulo">
-              <span class="renglon__n">Máscaras</span>
-            </li>
-            <li class="renglon renglon--hija">
-              <span class="renglon__n">HairTherapy</span>
-              <span class="renglon__p">$ 29.900</span>
-            </li>
-            <li class="renglon renglon--hija">
-              <span class="renglon__n">Framesi</span>
-              <span class="renglon__p">$ 43.900</span>
-            </li>
-            <li class="renglon renglon--hija">
-              <span class="renglon__n">L'Oréal</span>
-              <span class="renglon__p">$ 51.400</span>
-            </li>
-            <li class="renglon renglon--hija">
-              <span class="renglon__n">Davines</span>
-              <span class="renglon__p">$ 59.900</span>
-            </li>
-
-            <li class="renglon">
-              <span class="renglon__n">Brushing</span>
-              <span class="renglon__p">$ 28.900 <b class="ast" aria-hidden="true">*</b></span>
-            </li>
-            <li class="renglon">
-              <span class="renglon__n">Peinado suelto</span>
-              <span class="renglon__p">$ 51.900 <b class="ast" aria-hidden="true">*</b></span>
-            </li>
-            <li class="renglon">
-              <span class="renglon__n">Peinado recogido</span>
-              <span class="renglon__p">$ 72.000 <b class="ast" aria-hidden="true">*</b></span>
-            </li>
-            <li class="renglon">
-              <span class="renglon__n">Maquillaje <span class="renglon__ac">social</span></span>
-              <span class="renglon__p">$ 51.900</span>
-            </li>
-          </ul>
-        </div>
-
-        <div class="carta__grupo">
-          <h3 class="carta__t">Servicios técnicos</h3>
-          <ul class="carta__lista">
-            <li class="renglon">
-              <span class="renglon__n">Color con amoníaco <span class="renglon__ac">solo raíz · Wella / Schwarzkopf</span></span>
-              <span class="renglon__p">$ 58.900 <b class="ast" aria-hidden="true">*</b></span>
-            </li>
-            <li class="renglon">
-              <span class="renglon__n">Color sin amoníaco <span class="renglon__ac">solo raíz · Wella / Schwarzkopf</span></span>
-              <span class="renglon__p">$ 70.600 <b class="ast" aria-hidden="true">*</b></span>
-            </li>
-            <li class="renglon">
-              <span class="renglon__n">Mechas, balayage e iluminación</span>
-              <span class="renglon__p">$ 220.000 <b class="ast" aria-hidden="true">*</b></span>
-            </li>
-            <li class="renglon">
-              <span class="renglon__n">Botox y cauterización <span class="renglon__ac">sin formol</span></span>
-              <span class="renglon__p">$ 52.000</span>
-            </li>
-            <li class="renglon">
-              <span class="renglon__n">Shock de keratina <span class="renglon__ac">sin formol</span></span>
-              <span class="renglon__p">$ 72.000 <b class="ast" aria-hidden="true">*</b></span>
-            </li>
-            <li class="renglon">
-              <span class="renglon__n">Alisado <span class="renglon__ac">sin formol</span></span>
-              <span class="renglon__p">$ 90.000 <b class="ast" aria-hidden="true">*</b></span>
-            </li>
-          </ul>
-
-          <p class="carta__nota">
-            <b class="ast" aria-hidden="true">*</b>
-            A partir de ese valor. Varía según la cantidad de producto que se
-            utilice.
-          </p>
-          <p class="carta__nota">
-            <!-- TODO: si los precios cambian, se actualizan acá y en ningún
-                 otro lado. Conviene poner la fecha de la última actualización,
-                 para que nadie llegue con una lista vieja. -->
-            Si tenés dudas con alguno, escribinos y te lo pasamos antes de
-            reservar.
-          </p>
-        </div>
-
-      </div>
-
-      <!-- CTA de esta sección: acá todavía no se reserva, se pregunta.
-           Va en rosa (secundario) para no competir con el del inicio. -->
-      <p class="carta__cta">
-        <a class="boton boton--claro"
-           href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quer%C3%ADa%20consultar%20un%20precio%20antes%20de%20reservar"
-           target="_blank" rel="noopener">Consultar antes de reservar</a>
-      </p>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       TRABAJOS — banda oscura para que las fotos descansen. Son fotos
-       reales del salón: ver la tabla del README para reemplazarlas.
-       ============================================================ -->
-  <section class="seccion seccion--oscura" id="trabajos">
-    <div class="ancho">
-      <div class="cabeza">
-        <p class="volanta">Trabajos</p>
-        <h2 class="h2">Hecho en Closer</h2>
-        <p class="cabeza__nota">Todo lo que ves acá salió de este salón.</p>
-      </div>
-
-      <div class="galeria">
-        <figure class="galeria__i">
-          <img src="assets/img/trabajo-1.jpg" width="900" height="1200" loading="lazy"
-               alt="Color con balayage rubio sobre pelo largo ondulado, visto de espaldas, hecho en Closer">
-        </figure>
-        <figure class="galeria__i">
-          <img src="assets/img/nosotros.jpg" width="1000" height="1333" loading="lazy"
-               alt="Corte largo en capas sobre pelo castaño oscuro, con el movimiento marcado, hecho en Closer">
-        </figure>
-        <figure class="galeria__i">
-          <img src="assets/img/hero.jpg" width="1000" height="1333" loading="lazy"
-               alt="Peinado de cola alta, tirante y pulido, visto de perfil, hecho en Closer Peluquería">
-        </figure>
-        <figure class="galeria__i">
-          <img src="assets/img/trabajo-5.jpg" width="900" height="1200" loading="lazy"
-               alt="Iluminación con contorno en rubio claro, con la textura bien marcada, hecho en Closer">
-        </figure>
-        <figure class="galeria__i">
-          <img src="assets/img/trabajo-4.jpg" width="900" height="1200" loading="lazy"
-               alt="Mechas con contorno sobre pelo largo castaño oscuro, hecho en Closer">
-        </figure>
-        <figure class="galeria__i">
-          <img src="assets/img/trabajo-2.jpg" width="900" height="1200" loading="lazy"
-               alt="Iluminación con contorno sobre ondas rubias, en media melena larga, hecho en Closer">
-        </figure>
-        <figure class="galeria__i">
-          <img src="assets/img/trabajo-7.jpg" width="900" height="1200" loading="lazy"
+    <div class="grupo aparece" id="cortes">
+      <h3>Cortes y forma</h3>
+      <div class="fotos">
+        <figure>
+          <img src="assets/img/trabajo-7.jpg" loading="lazy" width="900" height="1200"
                alt="Corte largo en capas sobre pelo con reflejos claros, hecho en Closer">
         </figure>
-        <figure class="galeria__i">
-          <img src="assets/img/trabajo-9.jpg" width="900" height="1200" loading="lazy"
+        <figure>
+          <img src="assets/img/trabajo-9.jpg" loading="lazy" width="900" height="1200"
                alt="Corte en media melena sobre pelo oscuro con rulos, hecho en Closer">
         </figure>
-        <figure class="galeria__i">
-          <img src="assets/img/trabajo-8.jpg" width="900" height="1200" loading="lazy"
-               alt="Pelo largo castaño con reflejos suaves, visto de espaldas en el salón, hecho en Closer">
+        <figure>
+          <img src="assets/img/nosotros.jpg" loading="lazy" width="1000" height="1333"
+               alt="Corte largo en capas sobre pelo castaño oscuro, con el movimiento marcado, hecho en Closer">
         </figure>
       </div>
+    </div>
+    <p class="nota">
+      Todo lo que ves acá salió de este salón. Hay más en
+      <a href="https://instagram.com/closer_peluqueria" target="_blank" rel="noopener">@closer_peluqueria</a>
+    </p>
+  </section>
 
-      <p class="galeria__ig">
-        Hay más en
-        <a href="https://instagram.com/closer_peluqueria" target="_blank" rel="noopener">@closer_peluqueria</a>
+
+  <!-- EL SALÓN — lo que se describe acá está en la foto del local. -->
+  <section class="salon" id="salon">
+    <div class="marco aparece">
+      <img src="assets/img/salon.jpg" loading="lazy" width="900" height="1200"
+               alt="Interior del salón de Closer: los puestos frente a los espejos con luz, hormigón a la vista y plantas colgantes">
+    </div>
+    <div class="datos aparece">
+      <h2>El salón</h2>
+      <p>
+        Un local a la calle en Gorriti, con hormigón a la vista, plantas
+        colgando y los puestos alineados frente a los espejos. La luz es
+        cálida y el ritmo, tranquilo.
       </p>
+      <p><strong>Gorriti 4735</strong><br>Palermo Soho, CABA</p>
+      <p>
+        Lun, mar, mié y vie de 10:00 a 19:30<br>
+        Sáb de 10:00 a 17:00<br>
+        Jueves y domingo cerrado
+      </p>
+      <a class="boton" href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
+         target="_blank" rel="noopener">RESERVAR TURNO</a>
     </div>
   </section>
 
 
-  <!-- ============================================================
-       EL SALÓN — lo que se describe acá está en la foto del local:
-       hormigón a la vista, plantas, espejos con luz y vidriera a la calle.
-       ============================================================ -->
-  <section class="seccion" id="salon">
-    <div class="ancho salon">
-      <figure class="salon__foto">
-        <img src="assets/img/salon.jpg" width="900" height="1200" loading="lazy"
-             alt="Interior del salón de Closer: los puestos frente a los espejos con luz, hormigón a la vista y plantas colgantes">
-      </figure>
-
-      <div class="salon__txt">
-        <p class="volanta">El salón</p>
-        <h2 class="h2">Adentro</h2>
-        <p>
-          Un local a la calle en Gorriti, con hormigón a la vista, plantas
-          colgando y los puestos alineados frente a los espejos. La luz es
-          cálida y el ritmo, tranquilo.
+  <!-- RESEÑAS — reales, copiadas de Google palabra por palabra. Los errores de
+       tipeo son de quien las escribió y se dejan como están.
+       Para agregar una, se copia un <li class="resena"> entero. -->
+  <section class="resenas" id="resenas">
+    <h2 class="aparece">Lo que dicen las clientas</h2>
+    <ul class="resenas__lista">
+      <li class="resena aparece">
+        <p class="resena__estrellas" aria-label="5 de 5 estrellas">
+          <span aria-hidden="true">★★★★★</span>
         </p>
+        <blockquote class="resena__cita">
+          <p>Excelente trato! Entendió perfectamente lo que quería y el resultado fue justo lo que buscaba. Sin dudas volvería.</p>
+        </blockquote>
+        <footer class="resena__pie">
+          <cite class="resena__quien">Melani Vidal</cite>
+          <span class="resena__cuando">Google · hace 2 meses</span>
+        </footer>
+      </li>
+      <li class="resena aparece">
+        <p class="resena__estrellas" aria-label="5 de 5 estrellas">
+          <span aria-hidden="true">★★★★★</span>
+        </p>
+        <blockquote class="resena__cita">
+          <p>Pedí al Chat GPT peluquería cerca de donde me encontraba y me recomendó CLOSER, coirdiné por watsap, me pasaron catálogo de precios.. y el resultado fue un 10!! Gracias! Volveré!</p>
+        </blockquote>
+        <footer class="resena__pie">
+          <cite class="resena__quien">Roxana Asselle</cite>
+          <span class="resena__cuando">Google · hace 2 meses</span>
+        </footer>
+      </li>
+      <li class="resena aparece">
+        <p class="resena__estrellas" aria-label="5 de 5 estrellas">
+          <span aria-hidden="true">★★★★★</span>
+        </p>
+        <blockquote class="resena__cita">
+          <p>Calidez y calidad técnica de Mari y Facu. Muchas dedicación y mimo. Super recomendable. Gracias</p>
+        </blockquote>
+        <footer class="resena__pie">
+          <cite class="resena__quien">Alejandra Victoria Zigarán Alais</cite>
+          <span class="resena__cuando">Google · hace un año</span>
+        </footer>
+      </li>
+      <li class="resena aparece">
+        <p class="resena__estrellas" aria-label="5 de 5 estrellas">
+          <span aria-hidden="true">★★★★★</span>
+        </p>
+        <blockquote class="resena__cita">
+          <p>Te dan turno y cuando llegas te están esperando a vos solo. El lugar totalmente limpio, te atienden de 10. Excelente todo y con muy buena onda. Super recomendable.</p>
+        </blockquote>
+        <footer class="resena__pie">
+          <cite class="resena__quien">Gonzalo Dominguez</cite>
+          <span class="resena__cuando">Google · hace 4 años</span>
+        </footer>
+      </li>
+    </ul>
+    <p class="nota">
+      Están copiadas tal cual las publicaron en Google, sin corregir ni acortar.
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Closer+Peluquer%C3%ADa+Gorriti+4735+Palermo"
+         target="_blank" rel="noopener">Verlas en Google</a>
+    </p>
+  </section>
 
-        <dl class="datos">
-          <div class="datos__i">
-            <dt>Dirección</dt>
-            <dd>Gorriti 4735<br>Palermo Soho, CABA</dd>
-          </div>
-          <div class="datos__i">
-            <dt>Horarios</dt>
-            <dd>
-              Lun, mar, mié y vie · 10:00 a 19:30<br>
-              Sábado · 10:00 a 17:00<br>
-              <span class="datos__off">Jueves y domingo cerrado</span>
-            </dd>
-          </div>
-        </dl>
 
-        <!-- Mapa de Google, sin API key. Va apagado a tono con la paleta. -->
-        <iframe class="mapa" title="Mapa: Gorriti 4735, Palermo Soho, Buenos Aires"
+  <!-- TURNOS — la agenda online (Calendly), las vías de contacto y el mapa. -->
+  <section class="turnos" id="turnos">
+    <h2 class="aparece">Cómo reservar</h2>
+    <div class="grilla grilla--vias">
+      <a class="bloque via via--fuerte aparece" href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
+         target="_blank" rel="noopener">
+        <span class="via__k">Atención personalizada</span>
+        <span class="via__t">WhatsApp</span>
+        <span>11 2714-9770</span>
+      </a>
+      <a class="bloque via aparece" href="https://calendly.com/marita07-dta/30min"
+         target="_blank" rel="noopener">
+        <span class="via__k">Elegí día y horario</span>
+        <span class="via__t">Agenda online</span>
+        <span>Reservá en Calendly</span>
+      </a>
+      <a class="bloque claro via aparece" href="tel:+5491127149770">
+        <span class="via__k">Si preferís hablar</span>
+        <span class="via__t">Teléfono</span>
+        <span>11 2714-9770</span>
+      </a>
+      <a class="bloque via aparece" href="https://instagram.com/closer_peluqueria"
+         target="_blank" rel="noopener">
+        <span class="via__k">Para ver más trabajos</span>
+        <span class="via__t">Instagram</span>
+        <span>@closer_peluqueria</span>
+      </a>
+    </div>
+    <!-- Mapa de Google, sin API key. Va apagado a tono con la paleta. -->
+    <iframe class="mapa" title="Mapa: Gorriti 4735, Palermo Soho, Buenos Aires"
                 src="https://maps.google.com/maps?q=Gorriti%204735%2C%20Palermo%2C%20Buenos%20Aires&z=16&output=embed"
                 loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       RESEÑAS — reales, copiadas de Google palabra por palabra. Los errores
-       de tipeo son de quien las escribió y se dejan como están: la sección
-       dice que van sin retoques, y retocarlas sería mentir.
-       Para agregar una, se copia un <li class="resena"> entero.
-       ============================================================ -->
-  <section class="seccion seccion--crema" id="resenas">
-    <div class="ancho">
-      <div class="cabeza cabeza--centro">
-        <p class="volanta">Reseñas</p>
-        <h2 class="h2">Lo que dicen las clientas</h2>
-      </div>
-
-      <ul class="resenas">
-        <li class="resena">
-          <p class="resena__estrellas" aria-label="5 de 5 estrellas">
-            <span aria-hidden="true">★★★★★</span>
-          </p>
-          <blockquote class="resena__cita">
-            <p>Excelente trato! Entendió perfectamente lo que quería y el resultado fue justo lo que buscaba. Sin dudas volvería.</p>
-          </blockquote>
-          <footer class="resena__pie">
-            <cite class="resena__quien">Melani Vidal</cite>
-            <span class="resena__cuando">Google · hace 2 meses</span>
-          </footer>
-        </li>
-        <li class="resena">
-          <p class="resena__estrellas" aria-label="5 de 5 estrellas">
-            <span aria-hidden="true">★★★★★</span>
-          </p>
-          <blockquote class="resena__cita">
-            <p>Pedí al Chat GPT peluquería cerca de donde me encontraba y me recomendó CLOSER, coirdiné por watsap, me pasaron catálogo de precios.. y el resultado fue un 10!! Gracias! Volveré!</p>
-          </blockquote>
-          <footer class="resena__pie">
-            <cite class="resena__quien">Roxana Asselle</cite>
-            <span class="resena__cuando">Google · hace 2 meses</span>
-          </footer>
-        </li>
-        <li class="resena">
-          <p class="resena__estrellas" aria-label="5 de 5 estrellas">
-            <span aria-hidden="true">★★★★★</span>
-          </p>
-          <blockquote class="resena__cita">
-            <p>Calidez y calidad técnica de Mari y Facu. Muchas dedicación y mimo. Super recomendable. Gracias</p>
-          </blockquote>
-          <footer class="resena__pie">
-            <cite class="resena__quien">Alejandra Victoria Zigarán Alais</cite>
-            <span class="resena__cuando">Google · hace un año</span>
-          </footer>
-        </li>
-        <li class="resena">
-          <p class="resena__estrellas" aria-label="5 de 5 estrellas">
-            <span aria-hidden="true">★★★★★</span>
-          </p>
-          <blockquote class="resena__cita">
-            <p>Te dan turno y cuando llegas te están esperando a vos solo. El lugar totalmente limpio, te atienden de 10. Excelente todo y con muy buena onda. Super recomendable.</p>
-          </blockquote>
-          <footer class="resena__pie">
-            <cite class="resena__quien">Gonzalo Dominguez</cite>
-            <span class="resena__cuando">Google · hace 4 años</span>
-          </footer>
-        </li>
-      </ul>
-
-      <p class="resenas__nota">
-        Están copiadas tal cual las publicaron en Google, sin corregir ni
-        acortar.
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=Closer+Peluquer%C3%ADa+Gorriti+4735+Palermo"
-           target="_blank" rel="noopener">Verlas en Google</a>
-      </p>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       TURNOS — las tres vías de contacto.
-       ============================================================ -->
-  <section class="seccion" id="turnos">
-    <div class="ancho">
-      <div class="cabeza">
-        <p class="volanta">Turnos</p>
-        <h2 class="h2">Cómo reservar</h2>
-      </div>
-
-      <div class="vias">
-        <a class="via via--fuerte"
-           href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
-           target="_blank" rel="noopener">
-          <span class="via__k">La forma más rápida</span>
-          <span class="via__t">WhatsApp</span>
-          <span class="via__d">11 2714-9770</span>
-        </a>
-
-        <a class="via" href="tel:+5491127149770">
-          <span class="via__k">Si preferís hablar</span>
-          <span class="via__t">Teléfono</span>
-          <span class="via__d">11 2714-9770</span>
-        </a>
-
-        <a class="via" href="https://instagram.com/closer_peluqueria" target="_blank" rel="noopener">
-          <span class="via__k">Para ver más trabajos</span>
-          <span class="via__t">Instagram</span>
-          <span class="via__d">@closer_peluqueria</span>
-        </a>
-      </div>
-    </div>
   </section>
 
 </main>
 
 
-<!-- ============================================================
-     CIERRE + PIE — un solo bloque oscuro al final. Acá aparece el
-     símbolo (la C con la tijera), que también está en la cabecera.
-     ============================================================ -->
+<!-- PIE — el logo es negro sobre transparente; el CSS lo invierte. -->
 <footer class="pie">
-  <div class="ancho pie__in">
-
-    <div class="cierre">
-      <p class="cierre__t">Tu próximo corte<br><em>empieza con un mensaje.</em></p>
-      <a class="boton boton--claro boton--grande"
-         href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
-         target="_blank" rel="noopener">Escribinos por WhatsApp</a>
+  <div class="cierre aparece">
+    <p class="cierre__t">Tu próximo corte<br>empieza con un mensaje.</p>
+    <a class="boton" href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
+       target="_blank" rel="noopener">ESCRIBINOS POR WHATSAPP</a>
+  </div>
+  <div class="pie__abajo">
+    <img class="pie__logo" src="assets/img/logo.svg" alt="" width="150" height="90">
+    <div class="pie__datos">
+      <p><strong>Closer Peluquería</strong> · Gorriti 4735, Palermo Soho, CABA</p>
+      <p>Lun, mar, mié y vie de 10:00 a 19:30 · Sáb de 10:00 a 17:00 · Jueves y domingo cerrado</p>
+      <p>
+        <a href="tel:+5491127149770">11 2714-9770</a> ·
+        <a href="https://instagram.com/closer_peluqueria" target="_blank" rel="noopener">@closer_peluqueria</a>
+      </p>
     </div>
-
-    <div class="pie__abajo">
-      <!-- El símbolo está redibujado en vectores a partir de la imagen del
-           cliente. Si aparece el archivo original, reemplazá logo.svg y listo. -->
-      <img class="pie__logo" src="assets/img/logo.svg" alt="" width="150" height="90">
-
-      <div class="pie__datos">
-        <p><strong>Closer Peluquería</strong> · Gorriti 4735, Palermo Soho, CABA</p>
-        <p>Lun, mar, mié y vie de 10:00 a 19:30 · Sáb de 10:00 a 17:00 · Jueves y domingo cerrado</p>
-        <p>
-          <a href="tel:+5491127149770">11 2714-9770</a> ·
-          <a href="https://instagram.com/closer_peluqueria" target="_blank" rel="noopener">@closer_peluqueria</a>
-        </p>
-      </div>
-
-      <p class="pie__copy">© <span id="anio">2026</span> Closer Peluquería</p>
-    </div>
-
+    <p class="pie__copy">© <span id="anio">2026</span> Closer Peluquería</p>
   </div>
 </footer>
-
-
-<!-- Barra fija de mobile: aparece cuando el inicio sale de pantalla -->
-<a class="barra"
-   href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
-   target="_blank" rel="noopener" id="barra">Pedir turno por WhatsApp</a>
 
 <script src="assets/script.js"></script>
 </body>
