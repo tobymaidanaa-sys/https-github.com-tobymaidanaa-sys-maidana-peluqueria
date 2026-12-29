@@ -1,8 +1,8 @@
 # Closer Peluquería — la página
 
 Una sola página, en HTML, CSS y JavaScript escritos a mano. No usa ningún
-programa raro ni necesita internet para funcionar: son cuatro archivos, una
-carpeta de fotos y otra de tipografías.
+programa raro ni necesita internet para funcionar: son unos pocos archivos,
+una carpeta de fotos y otra de tipografías.
 
 ```
 closer/
@@ -13,6 +13,8 @@ closer/
     fuentes.css     declara las tipografías
     fuentes/        los archivos .woff2 de Fraunces y Karla
     img/            las fotos, el logo y el favicon
+  robots.txt        le dice a Google que puede leer la página
+  sitemap.xml       le pasa a Google la dirección de la página
   README.md         esto
 ```
 
@@ -34,9 +36,10 @@ Todo está escrito a mano en `index.html`. Si cambia alguno, buscalo con
 |---|---|---|
 | WhatsApp (link) | `wa.me/5491127149770` | 6 |
 | Teléfono (link para llamar) | `tel:+5491127149770` | 2 |
+| Teléfono (datos para Google) | `"telephone"` | 1 |
 | Teléfono (texto visible) | `11 2714-9770` | 3 |
-| Instagram | `closer_peluqueria` | 6 |
-| Dirección | `Gorriti 4735` | 6 |
+| Instagram | `closer_peluqueria` | 7 |
+| Dirección | `Gorriti 4735` | 7 |
 | Horario largo | `10:00 a 19:30` | 2 |
 | Horario corto | `10:00 a 17:00` | 2 |
 
@@ -158,6 +161,12 @@ cambia la dirección del salón o la frase, hay que rehacerla.
 En el `<head>` va con la dirección web completa. **Si cambia el dominio, hay que
 cambiarla ahí**, o la imagen deja de aparecer.
 
+### Si cambia el dominio
+
+Buscá `closer-peluqeiravercelapp.vercel.app` y reemplazalo en los tres archivos:
+`index.html` (la imagen para compartir, el `canonical` y los datos para Google),
+`robots.txt` y `sitemap.xml`.
+
 ### Si las fotos vienen del iPhone
 
 Las fotos del iPhone salen en **HEIC**, y **ningún navegador las muestra**. Hay
@@ -185,11 +194,13 @@ la tijera: a 32 píxeles la tijera se convierte en una mancha.
 
 ## Qué quedó pendiente
 
-El primero está marcado en el `index.html` con un comentario que empieza con
+Los dos primeros están marcados en el `index.html` con un comentario que empieza con
 `TODO`, así se encuentra rápido. El resto está anotado sólo acá:
 
 - [ ] **Fecha de actualización de los precios.** Conviene mostrarla, para que
       nadie llegue con una lista vieja.
+- [ ] **Los horarios en los datos para Google.** Faltan en el bloque
+      `application/ld+json` del `index.html` hasta que se confirmen.
 - [ ] **El logo original**, si existe: hoy está la reconstrucción vectorial.
 - [ ] **Las 5 fotos nuevas** (`nueva-1` a `nueva-5`). Van en
       `closer/assets/img/nuevas/`. Cuando estén: `nueva-1` reemplaza la del
