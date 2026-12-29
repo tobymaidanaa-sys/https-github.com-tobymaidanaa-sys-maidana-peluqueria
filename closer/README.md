@@ -40,6 +40,7 @@ Todo está escrito a mano en `index.html`. Si cambia alguno, buscalo con
 | Teléfono (texto visible) | `11 2714-9770` | 3 |
 | Instagram | `closer_peluqueria` | 7 |
 | Dirección | `Gorriti 4735` | 7 |
+| Horario del lunes | `10:00 a 19:00` | 2 |
 | Horario largo | `10:00 a 19:30` | 2 |
 | Horario corto | `10:00 a 17:00` | 2 |
 
@@ -63,7 +64,8 @@ Closer, quería consultar un precio antes de reservar"*.
 
 | Día | Horario |
 |---|---|
-| Lunes, martes, miércoles y viernes | 10:00 a 19:30 |
+| Lunes | 10:00 a 19:00 |
+| Martes, miércoles y viernes | 10:00 a 19:30 |
 | Jueves | 10:00 a 17:00 |
 | Sábado | 10:00 a 17:00 |
 | Domingo | Cerrado |
@@ -81,7 +83,7 @@ Cada renglón es así:
 ```html
 <li class="renglon">
   <span class="renglon__n">Corte damas <span class="renglon__ac">secado incluido</span></span>
-  <span class="renglon__p">$ 46.900</span>
+  <span class="renglon__p">$ 56.800</span>
 </li>
 ```
 
