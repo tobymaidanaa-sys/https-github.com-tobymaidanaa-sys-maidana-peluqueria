@@ -97,10 +97,13 @@
 
 <main id="contenido">
 
-  <!-- PORTADA — foto a pantalla completa con un velo oscuro. -->
+  <!-- PORTADA — en computadora la foto va a la derecha y se funde con el fondo;
+       en celular ocupa toda la pantalla. -->
   <section class="portada" id="inicio">
-    <img class="foto" src="assets/img/hero.jpg" fetchpriority="high" width="1000" height="1333"
-         alt="Peinado de cola alta, tirante y pulido, visto de perfil, hecho en Closer Peluquería">
+    <img class="foto" src="assets/img/portada.jpg" fetchpriority="high" width="1800" height="2400"
+         srcset="assets/img/portada-chica.jpg 1000w, assets/img/portada.jpg 1800w"
+         sizes="(min-width: 900px) 72vw, max(100vw, 75vh)"
+         alt="Balayage rubio sobre pelo muy largo con ondas, en el salón de Closer Peluquería">
     <div class="texto">
       <p class="sobre">Palermo Soho · Gorriti 4735</p>
       <h1>Cabellos que reflejan <em>tu mejor versión.</em></h1>
@@ -265,8 +268,12 @@
                alt="Color con balayage rubio sobre pelo largo ondulado, visto de espaldas, hecho en Closer">
         </figure>
         <figure>
-          <img src="assets/img/trabajo-2.jpg" loading="lazy" width="900" height="1200"
-               alt="Iluminación con contorno sobre ondas rubias, en media melena larga, hecho en Closer">
+          <img src="assets/img/trabajo-10.jpg" loading="lazy" width="900" height="1200"
+               alt="Balayage rubio dorado sobre pelo muy largo con ondas, visto de frente, hecho en Closer">
+        </figure>
+        <figure>
+          <img src="assets/img/trabajo-11.jpg" loading="lazy" width="900" height="1200"
+               alt="Iluminación rubia con contorno claro alrededor de la cara, en melena larga ondulada, hecho en Closer">
         </figure>
         <figure>
           <img src="assets/img/trabajo-5.jpg" loading="lazy" width="900" height="1200"
@@ -278,16 +285,20 @@
       <h3>Castaños y cobrizos</h3>
       <div class="fotos">
         <figure>
-          <img src="assets/img/trabajo-4.jpg" loading="lazy" width="900" height="1200"
-               alt="Mechas con contorno sobre pelo largo castaño oscuro, hecho en Closer">
+          <img src="assets/img/trabajo-12.jpg" loading="lazy" width="900" height="1200"
+               alt="Mechas castañas con contorno iluminado sobre pelo largo oscuro, visto de frente, hecho en Closer">
         </figure>
         <figure>
           <img src="assets/img/trabajo-8.jpg" loading="lazy" width="900" height="1200"
                alt="Pelo largo castaño con reflejos suaves, visto de espaldas en el salón, hecho en Closer">
         </figure>
         <figure>
-          <img src="assets/img/trabajo-3.jpg" loading="lazy" width="900" height="1200"
-               alt="Color cobrizo sobre rulos definidos y voluminosos, hecho en Closer">
+          <img src="assets/img/trabajo-13.jpg" loading="lazy" width="900" height="1200"
+               alt="Pelo largo castaño con puntas iluminadas, visto de costado y al aire libre, hecho en Closer">
+        </figure>
+        <figure>
+          <img src="assets/img/trabajo-14.jpg" loading="lazy" width="900" height="1200"
+               alt="Color cobrizo sobre rulos definidos con flequillo corto, hecho en Closer">
         </figure>
       </div>
     </div>
@@ -305,6 +316,10 @@
         <figure>
           <img src="assets/img/trabajo-6.jpg" loading="lazy" width="900" height="1200"
                alt="Corte mullet corto en pelo oscuro, con la textura natural a la vista, hecho en Closer">
+        </figure>
+        <figure>
+          <img src="assets/img/nosotros.jpg" loading="lazy" width="1000" height="1333"
+               alt="Corte largo en capas sobre pelo castaño oscuro, con el movimiento marcado, hecho en Closer">
         </figure>
       </div>
     </div>

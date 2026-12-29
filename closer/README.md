@@ -100,24 +100,25 @@ Guiate por esta tabla, no por el nombre. Ninguna se repite.
 
 | Archivo | Dónde aparece | Qué muestra hoy |
 |---|---|---|
-| `hero.jpg` | Portada | Peinado de cola alta, de perfil |
-| `trabajo-1.jpg` | Trabajos, rubios (1) | Balayage rubio sobre pelo largo |
-| `trabajo-2.jpg` | Trabajos, rubios (2) | Iluminación con contorno, ondas rubias |
-| `trabajo-5.jpg` | Trabajos, rubios (3) | Iluminación con contorno, rubio claro |
-| `trabajo-4.jpg` | Trabajos, castaños (1) | Mechas con contorno, castaño oscuro |
+| `portada.jpg` y `portada-chica.jpg` | Portada (la misma foto en dos tamaños) | Balayage rubio, de frente en el salón |
+| `trabajo-1.jpg` | Trabajos, rubios (1) | Balayage rubio, de espaldas |
+| `trabajo-10.jpg` | Trabajos, rubios (2) | Balayage rubio dorado, de frente |
+| `trabajo-11.jpg` | Trabajos, rubios (3) | Iluminación con contorno claro |
+| `trabajo-5.jpg` | Trabajos, rubios (4) | Iluminación con contorno, rubio claro |
+| `trabajo-12.jpg` | Trabajos, castaños (1) | Mechas castañas con contorno |
 | `trabajo-8.jpg` | Trabajos, castaños (2) | Pelo largo castaño, de espaldas |
-| `trabajo-3.jpg` | Trabajos, castaños (3) | Color cobrizo sobre rulos |
+| `trabajo-13.jpg` | Trabajos, castaños (3) | Castaño con puntas iluminadas, al aire libre |
+| `trabajo-14.jpg` | Trabajos, castaños (4) | Cobrizo sobre rulos |
 | `trabajo-7.jpg` | Trabajos, cortes (1) | Corte largo en capas con reflejos |
 | `trabajo-9.jpg` | Trabajos, cortes (2) | Corte en media melena con rulos |
 | `trabajo-6.jpg` | Trabajos, cortes (3) | Corte mullet corto |
+| `nosotros.jpg` | Trabajos, cortes (4) | Corte largo en capas, castaño oscuro |
 | `salon.jpg` | Sección "El salón" | El local |
-| `nosotros.jpg` | No se usa por ahora | Corte largo en capas, castaño oscuro |
+| `hero.jpg`, `trabajo-2.jpg`, `trabajo-3.jpg`, `trabajo-4.jpg` | No se usan por ahora | |
 
-Van todas **verticales**, de 900 × 1200 px. Las únicas distintas son `hero.jpg` y
-`nosotros.jpg`, de 1000 × 1333 px, que es la misma proporción. No hace falta
-recortarlas a medida: la página las encuadra sola con `object-fit`. Si una
-queda mal encuadrada, se ajusta el `object-position` de esa sección en el
-`styles.css`.
+Van todas **verticales**, en proporción 3:4: 900 × 1200 px las de Trabajos y
+1800 × 2400 px la de portada (más una copia de 1000 px para celulares). La
+página las encuadra sola con `object-fit`.
 
 Si cambiás una foto, cambiá también su texto alternativo (el `alt=` en el
 `index.html`), que describe lo que se ve para quien no puede verla. **Un `alt`
@@ -171,8 +172,6 @@ la tijera: a 32 píxeles la tijera se convierte en una mancha.
 - [ ] **El logo original**, si existe: hoy está la reconstrucción vectorial.
 - [ ] **La foto de Mary.** El círculo de "Quién te atiende" lleva el logo hasta
       que esté. El comentario `TODO` del `index.html` dice cómo ponerla.
-- [ ] **Una foto horizontal para la portada.** La actual es vertical y en
-      computadora se ve muy ampliada.
 
 ## Las reseñas
 
