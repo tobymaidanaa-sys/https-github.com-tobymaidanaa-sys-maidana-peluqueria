@@ -1,8 +1,8 @@
 # Closer Peluquería — la página
 
 Una sola página, en HTML, CSS y JavaScript escritos a mano. No usa ningún
-programa raro ni necesita internet para funcionar: son cuatro archivos, una
-carpeta de fotos y otra de tipografías.
+programa raro ni necesita internet para funcionar: son unos pocos archivos,
+una carpeta de fotos y otra de tipografías.
 
 ```
 closer/
@@ -13,6 +13,8 @@ closer/
     fuentes.css     declara las tipografías
     fuentes/        los archivos .woff2 de Fraunces y Karla
     img/            las fotos, el logo y el favicon
+  robots.txt        le dice a Google que puede leer la página
+  sitemap.xml       le pasa a Google la dirección de la página
   README.md         esto
 ```
 
@@ -34,9 +36,10 @@ Todo está escrito a mano en `index.html`. Si cambia alguno, buscalo con
 |---|---|---|
 | WhatsApp (link) | `wa.me/5491127149770` | 6 |
 | Teléfono (link para llamar) | `tel:+5491127149770` | 2 |
+| Teléfono (datos para Google) | `"telephone"` | 1 |
 | Teléfono (texto visible) | `11 2714-9770` | 3 |
-| Instagram | `closer_peluqueria` | 6 |
-| Dirección | `Gorriti 4735` | 6 |
+| Instagram | `closer_peluqueria` | 7 |
+| Dirección | `Gorriti 4735` | 7 |
 | Horario largo | `10:00 a 19:30` | 2 |
 | Horario corto | `10:00 a 17:00` | 2 |
 
@@ -61,11 +64,12 @@ Closer, quería consultar un precio antes de reservar"*.
 | Día | Horario |
 |---|---|
 | Lunes, martes, miércoles y viernes | 10:00 a 19:30 |
-| Jueves | 10:00 a 17:00 |
+| Jueves | Cerrado |
 | Sábado | 10:00 a 17:00 |
 | Domingo | Cerrado |
 
-Aparecen en dos lugares: la sección "Adentro" y el pie. Cambialos en los dos.
+Aparecen en tres lugares: la sección "Adentro", el pie y los datos para Google
+(`openingHoursSpecification`, en el `<head>`). Cambialos en los tres.
 
 ## Los precios
 
@@ -78,7 +82,7 @@ Cada renglón es así:
 ```html
 <li class="renglon">
   <span class="renglon__n">Corte damas <span class="renglon__ac">secado incluido</span></span>
-  <span class="renglon__p">$ 46.900</span>
+  <span class="renglon__p">$ 56.800</span>
 </li>
 ```
 
@@ -157,6 +161,12 @@ cambia la dirección del salón o la frase, hay que rehacerla.
 
 En el `<head>` va con la dirección web completa. **Si cambia el dominio, hay que
 cambiarla ahí**, o la imagen deja de aparecer.
+
+### Si cambia el dominio
+
+Buscá `closer-peluqeiravercelapp.vercel.app` y reemplazalo en los tres archivos:
+`index.html` (la imagen para compartir, el `canonical` y los datos para Google),
+`robots.txt` y `sitemap.xml`.
 
 ### Si las fotos vienen del iPhone
 

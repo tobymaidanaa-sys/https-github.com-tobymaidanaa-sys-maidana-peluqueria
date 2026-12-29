@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://closer-peluqeiravercelapp.vercel.app/sitemap.xml
