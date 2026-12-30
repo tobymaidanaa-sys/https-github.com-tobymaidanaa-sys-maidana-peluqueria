@@ -82,6 +82,9 @@ a:focus-visible, iframe:focus-visible, summary:focus-visible{
 }
 .skip:focus{ left: 0; }
 
+/* <picture> sólo elige el archivo: la foto se acomoda como si no estuviera */
+picture{ display: contents; }
+
 /* ---------- Encabezado ---------- */
 .barra{
   position: fixed; inset: 0 0 auto; z-index: 10;
@@ -169,7 +172,7 @@ a:focus-visible, iframe:focus-visible, summary:focus-visible{
   width: 100%; height: 100%; overflow: hidden;
   border-radius: 50%; background: #E3DFD6;
 }
-.mary__foto > div > img{ width: 100%; height: 100%; object-fit: cover; }
+.mary__foto img{ width: 100%; height: 100%; object-fit: cover; }
 /* El aro fino que asoma detrás del círculo */
 .mary__foto::before{
   content: ""; position: absolute; inset: -4px -14px -14px 0;

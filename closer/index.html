@@ -53,6 +53,12 @@
     "addressLocality": "CABA",
     "addressCountry": "AR"
   },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -34.59117,
+    "longitude": -58.42843
+  },
+  "priceRange": "$$",
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
@@ -93,15 +99,19 @@
   </details>
   <a class="marca" href="#inicio">CLOSER<br>PELUQUERÍA</a>
   <a class="boton boton--linea boton--chico" href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quiero%20pedir%20un%20turno"
-     target="_blank" rel="noopener">Reservar</a>
+     target="_blank" rel="noopener" aria-label="Reservar turno por WhatsApp">Reservar</a>
 </header>
 
 <main id="contenido">
 
   <!-- PORTADA — foto a pantalla completa con un velo oscuro. -->
   <section class="portada" id="inicio">
-    <img class="foto" src="assets/img/hero.jpg" fetchpriority="high" width="1000" height="1333"
+    <picture>
+      <source type="image/webp" sizes="100vw"
+              srcset="assets/img/hero-600.webp 600w, assets/img/hero.webp 1000w">
+      <img class="foto" src="assets/img/hero.jpg" fetchpriority="high" width="1000" height="1333"
          alt="Peinado de cola alta, tirante y pulido, visto de perfil, hecho en Closer Peluquería">
+    </picture>
     <div class="texto">
       <p class="sobre">Palermo Soho · Gorriti 4735</p>
       <h1>Cabellos que reflejan <em>tu mejor versión.</em></h1>
@@ -170,7 +180,13 @@
   <!-- MARY — la foto es cuadrada y se recorta en círculo. -->
   <section class="mary" id="mary">
     <div class="mary__foto aparece">
-      <div><img src="assets/img/mary.jpg" width="1000" height="1000" alt="Mary Fernández" loading="lazy"></div>
+      <div>
+        <picture>
+          <source type="image/webp" sizes="(max-width: 727px) 240px, (max-width: 1393px) 33vw, 460px"
+                  srcset="assets/img/mary-600.webp 600w, assets/img/mary.webp 1000w">
+          <img src="assets/img/mary.jpg" width="1000" height="1000" alt="Mary Fernández" loading="lazy">
+        </picture>
+      </div>
     </div>
     <div class="mary__txt aparece">
       <p class="sobre">Quién te atiende</p>
@@ -241,10 +257,11 @@
       <div class="bloque consulta">
         <p>¿No sabés qué necesita tu pelo?</p>
         <a class="boton boton--linea" href="https://wa.me/5491127149770?text=Hola%20Closer%2C%20quer%C3%ADa%20consultar%20un%20precio%20antes%20de%20reservar"
-           target="_blank" rel="noopener">Consultar</a>
+           target="_blank" rel="noopener" aria-label="Consultar precios por WhatsApp">Consultar</a>
       </div>
     </div>
-    <p class="nota">* A partir de ese valor. Varía según la cantidad de producto que se utilice.</p>
+    <p class="nota">* A partir de ese valor. Varía según la cantidad de producto que se utilice.<br>
+      Precios vigentes a diciembre de 2026.</p>
   </section>
 
 
@@ -293,20 +310,36 @@
       <h3>Rubios e iluminación</h3>
       <div class="fotos">
         <figure>
-          <img src="assets/img/trabajo-1.jpg" loading="lazy" width="900" height="1200"
+          <picture>
+            <source type="image/webp" sizes="(max-width: 899px) 50vw, 25vw"
+                    srcset="assets/img/trabajo-1-600.webp 600w, assets/img/trabajo-1.webp 900w">
+            <img src="assets/img/trabajo-1.jpg" loading="lazy" width="900" height="1200"
                alt="Color con balayage rubio sobre pelo largo ondulado, visto de espaldas, hecho en Closer">
+          </picture>
         </figure>
         <figure>
-          <img src="assets/img/trabajo-10.jpg" loading="lazy" width="900" height="1200"
+          <picture>
+            <source type="image/webp" sizes="(max-width: 899px) 50vw, 25vw"
+                    srcset="assets/img/trabajo-10-600.webp 600w, assets/img/trabajo-10.webp 900w">
+            <img src="assets/img/trabajo-10.jpg" loading="lazy" width="900" height="1200"
                alt="Balayage rubio dorado sobre pelo muy largo con ondas, visto de frente, hecho en Closer">
+          </picture>
         </figure>
         <figure>
-          <img src="assets/img/trabajo-11.jpg" loading="lazy" width="900" height="1200"
+          <picture>
+            <source type="image/webp" sizes="(max-width: 899px) 50vw, 25vw"
+                    srcset="assets/img/trabajo-11-600.webp 600w, assets/img/trabajo-11.webp 900w">
+            <img src="assets/img/trabajo-11.jpg" loading="lazy" width="900" height="1200"
                alt="Iluminación rubia con contorno claro alrededor de la cara, en melena larga ondulada, hecho en Closer">
+          </picture>
         </figure>
         <figure>
-          <img src="assets/img/trabajo-5.jpg" loading="lazy" width="900" height="1200"
+          <picture>
+            <source type="image/webp" sizes="(max-width: 899px) 50vw, 25vw"
+                    srcset="assets/img/trabajo-5-600.webp 600w, assets/img/trabajo-5.webp 900w">
+            <img src="assets/img/trabajo-5.jpg" loading="lazy" width="900" height="1200"
                alt="Iluminación con contorno en rubio claro, con la textura bien marcada, hecho en Closer">
+          </picture>
         </figure>
       </div>
     </div>
@@ -314,20 +347,36 @@
       <h3>Castaños y cobrizos</h3>
       <div class="fotos">
         <figure>
-          <img src="assets/img/trabajo-12.jpg" loading="lazy" width="900" height="1200"
+          <picture>
+            <source type="image/webp" sizes="(max-width: 899px) 50vw, 25vw"
+                    srcset="assets/img/trabajo-12-600.webp 600w, assets/img/trabajo-12.webp 900w">
+            <img src="assets/img/trabajo-12.jpg" loading="lazy" width="900" height="1200"
                alt="Mechas castañas con contorno iluminado sobre pelo largo oscuro, visto de frente, hecho en Closer">
+          </picture>
         </figure>
         <figure>
-          <img src="assets/img/trabajo-8.jpg" loading="lazy" width="900" height="1200"
+          <picture>
+            <source type="image/webp" sizes="(max-width: 899px) 50vw, 25vw"
+                    srcset="assets/img/trabajo-8-600.webp 600w, assets/img/trabajo-8.webp 900w">
+            <img src="assets/img/trabajo-8.jpg" loading="lazy" width="900" height="1200"
                alt="Pelo largo castaño con reflejos suaves, visto de espaldas en el salón, hecho en Closer">
+          </picture>
         </figure>
         <figure>
-          <img src="assets/img/trabajo-13.jpg" loading="lazy" width="900" height="1200"
+          <picture>
+            <source type="image/webp" sizes="(max-width: 899px) 50vw, 25vw"
+                    srcset="assets/img/trabajo-13-600.webp 600w, assets/img/trabajo-13.webp 900w">
+            <img src="assets/img/trabajo-13.jpg" loading="lazy" width="900" height="1200"
                alt="Pelo largo castaño con puntas iluminadas, visto de costado y al aire libre, hecho en Closer">
+          </picture>
         </figure>
         <figure>
-          <img src="assets/img/trabajo-14.jpg" loading="lazy" width="900" height="1200"
+          <picture>
+            <source type="image/webp" sizes="(max-width: 899px) 50vw, 25vw"
+                    srcset="assets/img/trabajo-14-600.webp 600w, assets/img/trabajo-14.webp 900w">
+            <img src="assets/img/trabajo-14.jpg" loading="lazy" width="900" height="1200"
                alt="Color cobrizo sobre rulos definidos con flequillo corto, hecho en Closer">
+          </picture>
         </figure>
       </div>
     </div>
@@ -335,20 +384,36 @@
       <h3>Cortes y forma</h3>
       <div class="fotos">
         <figure>
-          <img src="assets/img/trabajo-7.jpg" loading="lazy" width="900" height="1200"
+          <picture>
+            <source type="image/webp" sizes="(max-width: 899px) 50vw, 25vw"
+                    srcset="assets/img/trabajo-7-600.webp 600w, assets/img/trabajo-7.webp 900w">
+            <img src="assets/img/trabajo-7.jpg" loading="lazy" width="900" height="1200"
                alt="Corte largo en capas sobre pelo con reflejos claros, hecho en Closer">
+          </picture>
         </figure>
         <figure>
-          <img src="assets/img/trabajo-9.jpg" loading="lazy" width="900" height="1200"
+          <picture>
+            <source type="image/webp" sizes="(max-width: 899px) 50vw, 25vw"
+                    srcset="assets/img/trabajo-9-600.webp 600w, assets/img/trabajo-9.webp 900w">
+            <img src="assets/img/trabajo-9.jpg" loading="lazy" width="900" height="1200"
                alt="Corte en media melena sobre pelo oscuro con rulos, hecho en Closer">
+          </picture>
         </figure>
         <figure>
-          <img src="assets/img/trabajo-6.jpg" loading="lazy" width="900" height="1200"
+          <picture>
+            <source type="image/webp" sizes="(max-width: 899px) 50vw, 25vw"
+                    srcset="assets/img/trabajo-6-600.webp 600w, assets/img/trabajo-6.webp 900w">
+            <img src="assets/img/trabajo-6.jpg" loading="lazy" width="900" height="1200"
                alt="Corte mullet corto en pelo oscuro, con la textura natural a la vista, hecho en Closer">
+          </picture>
         </figure>
         <figure>
-          <img src="assets/img/nosotros.jpg" loading="lazy" width="1000" height="1333"
+          <picture>
+            <source type="image/webp" sizes="(max-width: 899px) 50vw, 25vw"
+                    srcset="assets/img/nosotros-600.webp 600w, assets/img/nosotros.webp 1000w">
+            <img src="assets/img/nosotros.jpg" loading="lazy" width="1000" height="1333"
                alt="Corte largo en capas sobre pelo castaño oscuro, con el movimiento marcado, hecho en Closer">
+          </picture>
         </figure>
       </div>
     </div>
@@ -362,8 +427,12 @@
   <!-- EL SALÓN — lo que se describe acá está en la foto del local. -->
   <section class="salon" id="salon">
     <div class="marco aparece">
-      <img src="assets/img/salon.jpg" loading="lazy" width="900" height="1200"
+      <picture>
+        <source type="image/webp" sizes="(max-width: 699px) 100vw, 50vw"
+                srcset="assets/img/salon-600.webp 600w, assets/img/salon.webp 900w">
+        <img src="assets/img/salon.jpg" loading="lazy" width="900" height="1200"
                alt="Interior del salón de Closer: los puestos frente a los espejos con luz, hormigón a la vista y plantas colgantes">
+      </picture>
     </div>
     <div class="datos aparece">
       <p class="sobre">Dónde estamos</p>
