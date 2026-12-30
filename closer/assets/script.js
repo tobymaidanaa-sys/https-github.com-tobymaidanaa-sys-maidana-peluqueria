@@ -15,28 +15,33 @@
 
   /* El menú se cierra al elegir una sección, con Escape o tocando afuera */
   var menu = document.getElementById("menu");
-  menu.querySelectorAll("a").forEach(function (a) {
-    a.addEventListener("click", function () { menu.open = false; });
-  });
-  document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && menu.open) {
-      menu.open = false;
-      menu.querySelector("summary").focus();
-    }
-  });
-  document.addEventListener("click", function (e) {
-    if (menu.open && !menu.contains(e.target)) menu.open = false;
-  });
+  if (menu) {
+    menu.querySelectorAll("a").forEach(function (a) {
+      a.addEventListener("click", function () { menu.open = false; });
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && menu.open) {
+        menu.open = false;
+        var boton = menu.querySelector("summary");
+        if (boton) boton.focus();
+      }
+    });
+    document.addEventListener("click", function (e) {
+      if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
+  }
 
   if (!("IntersectionObserver" in window)) return;
   document.documentElement.classList.add("js");
 
   var barra = document.getElementById("barra");
-  function encabezado() {
-    barra.classList.toggle("solida", window.scrollY > 40);
+  if (barra) {
+    var encabezado = function () {
+      barra.classList.toggle("solida", window.scrollY > 40);
+    };
+    window.addEventListener("scroll", encabezado, { passive: true });
+    encabezado();
   }
-  window.addEventListener("scroll", encabezado, { passive: true });
-  encabezado();
 
   /* Cada bloque aparece una sola vez */
   var ver = new IntersectionObserver(function (entradas) {

@@ -89,10 +89,20 @@ chica al pie de un bloque ("Los tres, sin formol") es `bloque__nota`.
 
 Para agregar o sacar un servicio, se copia o se borra un `<li>` entero.
 
+Al pie de la sección dice *"Precios vigentes a diciembre de 2026"*. **Cada vez
+que se confirma o cambia la lista hay que actualizar ese mes**: una fecha vieja
+hace dudar de todos los precios.
+
 ## Cómo cambiar las fotos
 
 Están todas las fotos reales del salón. Para cambiar alguna, guardá la nueva
-**con el mismo nombre de archivo** y no hay que tocar el HTML.
+**con el mismo nombre de archivo** y no hay que tocar el HTML. Después corré,
+desde la raíz del repositorio, `python3 .claude/scripts/fotos_webp.py`.
+
+Ese paso no se puede saltear: la página muestra una copia más liviana de cada
+foto, en WebP y en dos tamaños (`trabajo-1.webp` y `trabajo-1-600.webp`), y el
+JPEG queda de respaldo para navegadores viejos. Sin correrlo, casi todos
+seguirían viendo la foto anterior.
 
 ### El nombre del archivo no dice dónde aparece
 
@@ -170,8 +180,6 @@ la tijera: a 32 píxeles la tijera se convierte en una mancha.
 
 ## Qué quedó pendiente
 
-- [ ] **Fecha de actualización de los precios.** Conviene mostrarla, para que
-      nadie llegue con una lista vieja.
 - [ ] **El logo original**, si existe: hoy está la reconstrucción vectorial.
 
 ## Las reseñas
