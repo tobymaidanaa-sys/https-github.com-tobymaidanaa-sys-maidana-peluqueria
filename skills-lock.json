@@ -1,17 +1,67 @@
 {
-  "version": 1,
   "skills": {
+    "ar-monotributo": {
+      "commit": "9c898570d229f0918001155e9e34127eb65cc655",
+      "computedHash": "6f0cc5b35bc9b7a6907db9231df826b832b4a07904dc3d14bd0d03699290f6e4",
+      "ref": "main",
+      "skillPath": "agent-skills/ar-monotributo/SKILL.md",
+      "source": "openaccountants/openaccountants",
+      "sourceType": "github"
+    },
+    "churn-prevention": {
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "computedHash": "99faa013f84fd03caf6f2f05279082ae11dc9f9edff4ff40ba5ce17b0fd42437",
+      "skillPath": "skills/churn-prevention/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
     "diseño": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": "skills/frontend-design/SKILL.md",
-      "computedHash": "4eabc66183767153e404b39d1b839b1c37f2d82d86f0a0d7e880a579d8d62336"
+      "source": "anthropics/skills",
+      "sourceType": "github"
     },
     "frontend-design": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
+      "computedHash": "e1481fcd7484d1bc55f2ca7170b788d7357821f5595d27e7132ec7df6841b0cf",
       "skillPath": "skills/frontend-design/SKILL.md",
-      "computedHash": "4eabc66183767153e404b39d1b839b1c37f2d82d86f0a0d7e880a579d8d62336"
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "offers": {
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "computedHash": "3641ad9980f4cfb0e5b8810b0cfecd7f724b9e0076152930c06de8884d1ad791",
+      "skillPath": "skills/offers/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "pricing": {
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "computedHash": "067870b996acc8f6d52b34c35e70e76c2ceb83dcdaad3ee1e1ef22910d2cd130",
+      "skillPath": "skills/pricing/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "referrals": {
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "computedHash": "42c702462e82f9c40063276db4c102c53b9562c4e49745f22c1520e43e89edf0",
+      "skillPath": "skills/referrals/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "seo-audit": {
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "computedHash": "387228e77445bde085ab9ed4041283af5209c412ad7e594f6b49cef4084d68ea",
+      "skillPath": "skills/seo-audit/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "sms": {
+      "commit": "47035bbd89c1b472dc54c011189d234d68e9c234",
+      "computedHash": "79d0a5a76437afcd2fcc8c049dbcef7392de767a7b14899037039c495939e706",
+      "skillPath": "skills/sms/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
