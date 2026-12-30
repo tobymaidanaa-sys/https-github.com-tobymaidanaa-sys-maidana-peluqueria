@@ -135,8 +135,8 @@ a:focus-visible, iframe:focus-visible, summary:focus-visible{
 .portada__ig:hover{ color: var(--rosa); }
 
 /* ---------- Misión ---------- */
-.mision, .servicios, .trabajos, .resenas, .turnos{ padding: var(--aire) var(--lado); }
-.servicios, .trabajos, .salon, .resenas, .turnos{ scroll-margin-top: 60px; }
+.mision, .servicios, .color, .trabajos, .resenas, .turnos{ padding: var(--aire) var(--lado); }
+.servicios, .color, .trabajos, .salon, .resenas, .turnos{ scroll-margin-top: 60px; }
 .grupo{ scroll-margin-top: 100px; }
 .mision{ background: var(--arena); }
 .mision__in{ display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 32px clamp(32px, 10vw, 160px); }
@@ -193,6 +193,17 @@ a:focus-visible, iframe:focus-visible, summary:focus-visible{
 .bloque__nota{ margin: 12px 0 0; font-size: 14px; color: var(--gris); }
 .consulta p{ margin: 0 0 22px; font-family: var(--serif); font-size: 28px; line-height: 1.2; }
 .servicios > .nota{ margin: 48px 0 0; }
+
+/* ---------- Color ---------- */
+.color{ background: var(--cafe); color: var(--claro); }
+.color .rotulo::before{ background: rgba(246, 245, 238, .22); }
+.color .rotulo__der{ color: var(--oro); }
+.color__in{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px clamp(32px, 8vw, 120px); }
+.color__in p{ margin: 22px 0 30px; max-width: 46ch; color: rgba(246, 245, 238, .82); }
+.color__datos{ margin: 0; }
+.color__datos > div{ padding: 20px 0; border-top: 1px solid rgba(246, 245, 238, .22); }
+.color__datos dt{ font-family: var(--serif); font-size: 26px; line-height: 1.2; }
+.color__datos dd{ margin: 6px 0 0; color: rgba(246, 245, 238, .82); }
 
 /* ---------- Trabajos ---------- */
 .filtros{ display: flex; flex-wrap: wrap; gap: 10px; margin: 32px 0 56px; }
@@ -277,7 +288,7 @@ figure{ margin: 0; overflow: hidden; aspect-ratio: 3/4; }
 @media (max-width: 699px){
   .barra > .boton{ padding: 10px 16px; font-size: 11px; letter-spacing: .12em; }
   .sobre--tenue{ max-width: 30ch; }
-  .mision__in, .lista, .salon, .resenas__lista, .grilla{ grid-template-columns: minmax(0, 1fr); }
+  .mision__in, .color__in, .lista, .salon, .resenas__lista, .grilla{ grid-template-columns: minmax(0, 1fr); }
   .lista, .resenas__lista{ row-gap: 40px; }
   .pilares{ grid-template-columns: minmax(0, 1fr); padding-block: 40px; }
   .pilares details:last-child{ border-bottom: 1px solid var(--linea); }

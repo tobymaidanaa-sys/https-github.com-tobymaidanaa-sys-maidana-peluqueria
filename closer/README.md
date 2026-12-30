@@ -34,7 +34,7 @@ Todo está escrito a mano en `index.html`. Si cambia alguno, buscalo con
 
 | Dato | Cómo buscarlo | Veces |
 |---|---|---|
-| WhatsApp (link) | `wa.me/5491127149770` | 7 |
+| WhatsApp (link) | `wa.me/5491127149770` | 8 |
 | Agenda online (link) | `calendly.com/marita07-dta` | 1 |
 | Teléfono (link para llamar) | `tel:+5491127149770` | 2 |
 | Teléfono (datos para Google) | `"telephone"` | 1 |
@@ -56,9 +56,9 @@ Si cambia la **dirección**, buscar `Gorriti 4735` no alcanza. Revisá también:
 
 El mensaje que ya viene escrito cuando alguien abre el WhatsApp es
 *"Hola Closer, quiero pedir un turno"*. Está en la parte `?text=` de 6 de los
-7 links: si lo cambiás, cambialo en los 6. El otro, "Consultar" (en
-"Servicios"), lleva a propósito un mensaje distinto: *"Hola Closer, quería
-consultar un precio antes de reservar"*.
+8 links: si lo cambiás, cambialo en los 6. Los otros dos llevan a propósito un
+mensaje distinto, para saber de dónde viene la consulta: "Consultar" (en
+"Servicios") y "Mandanos una foto" (en "Color").
 
 ### Los horarios que están publicados
 
@@ -74,8 +74,8 @@ Aparecen en tres lugares: la sección "El salón", el pie y los datos para Googl
 
 ## Los precios
 
-Están en la sección "Servicios" del `index.html` y **no se guardan en ningún
-otro lado**: se editan ahí y listo. Son cinco bloques: Corte y lavado, Color,
+Están en la sección "Servicios" del `index.html` y se editan ahí. Los de
+**raíz y mechas** se repiten en la sección "Color": si cambian, van en los dos. Son cinco bloques: Corte y lavado, Color,
 Alisados, Máscaras y ampollas, y Peinados.
 
 Cada renglón es así:
@@ -178,7 +178,8 @@ la tijera: a 32 píxeles la tijera se convierte en una mancha.
 
 Son reales, copiadas de Google palabra por palabra, y están escritas a mano en
 la sección "Reseñas" del `index.html`. Para agregar una, se copia un
-`<li class="resena">` entero y se cambian el texto, el nombre y la fecha.
+`<li class="resena">` entero y se cambian el texto y el nombre. No llevan
+fecha: un "hace 2 meses" escrito a mano queda viejo.
 
 **No se inventan ni se retocan.** Los errores de tipeo son de quien las
 escribió y se dejan como están: la propia sección dice que van sin retoques, y
