@@ -2,7 +2,7 @@
 
 Una sola página, en HTML, CSS y JavaScript escritos a mano. No usa ningún
 programa raro ni necesita internet para funcionar: son unos pocos archivos,
-una carpeta de fotos y otra de tipografías.
+una carpeta de fotos y otra con las tipografías.
 
 ```
 closer/
@@ -11,7 +11,7 @@ closer/
     styles.css      cómo se ve
     script.js       lo poco que se mueve
     fuentes.css     declara las tipografías
-    fuentes/        los archivos .woff2 de Fraunces y Karla
+    fuentes/        los .woff2 de Instrument Serif y Manrope, y sus licencias
     img/            las fotos, el logo y el favicon
   robots.txt        le dice a Google que puede leer la página
   sitemap.xml       le pasa a Google la dirección de la página
@@ -34,30 +34,31 @@ Todo está escrito a mano en `index.html`. Si cambia alguno, buscalo con
 
 | Dato | Cómo buscarlo | Veces |
 |---|---|---|
-| WhatsApp (link) | `wa.me/5491127149770` | 6 |
+| WhatsApp (link) | `wa.me/5491127149770` | 8 |
+| Agenda online (link) | `calendly.com/marita07-dta` | 1 |
 | Teléfono (link para llamar) | `tel:+5491127149770` | 2 |
 | Teléfono (datos para Google) | `"telephone"` | 1 |
 | Teléfono (texto visible) | `11 2714-9770` | 3 |
-| Instagram | `closer_peluqueria` | 7 |
-| Dirección | `Gorriti 4735` | 7 |
+| Instagram | `closer_peluqueria` | 8 |
+| Dirección | `Gorriti 4735` | 8 |
 | Horario largo | `10:00 a 19:30` | 2 |
 | Horario corto | `10:00 a 17:00` | 2 |
 
 Si cambia la **dirección**, buscar `Gorriti 4735` no alcanza. Revisá también:
 
 - El mapa: lleva la dirección escrita adentro del `src` del `iframe`, en la
-  sección "Adentro".
+  sección "Turnos".
 - El link "Verlas en Google", en la sección "Reseñas": la lleva escrita como
   `Gorriti+4735`.
-- El texto de "Adentro", que nombra la calle sin número ("Un local a la calle
+- El texto de "El salón", que nombra la calle sin número ("Un local a la calle
   en Gorriti").
 - La imagen para compartir, `og.jpg`, que la lleva dibujada.
 
 El mensaje que ya viene escrito cuando alguien abre el WhatsApp es
-*"Hola Closer, quiero pedir un turno"*. Está en la parte `?text=` de 5 de los
-6 links: si lo cambiás, cambialo en los 5. El otro, "Consultar antes de
-reservar" (en "Servicios"), lleva a propósito un mensaje distinto: *"Hola
-Closer, quería consultar un precio antes de reservar"*.
+*"Hola Closer, quiero pedir un turno"*. Está en la parte `?text=` de 6 de los
+8 links: si lo cambiás, cambialo en los 6. Los otros dos llevan a propósito un
+mensaje distinto, para saber de dónde viene la consulta: "Consultar" (en
+"Servicios") y "Mandanos una foto" (en "Color").
 
 ### Los horarios que están publicados
 
@@ -68,87 +69,75 @@ Closer, quería consultar un precio antes de reservar"*.
 | Sábado | 10:00 a 17:00 |
 | Domingo | Cerrado |
 
-Aparecen en tres lugares: la sección "Adentro", el pie y los datos para Google
+Aparecen en tres lugares: la sección "El salón", el pie y los datos para Google
 (`openingHoursSpecification`, en el `<head>`). Cambialos en los tres.
 
 ## Los precios
 
-Están transcriptos del cartel del salón, en la sección "Servicios" del
-`index.html`, y **no se guardan en ningún otro lado**: se editan ahí y listo.
-Son dos grupos, `Servicios` y `Servicios técnicos`.
+Están en la sección "Servicios" del `index.html` y se editan ahí. Los de
+**raíz y mechas** se repiten en la sección "Color": si cambian, van en los dos. Son cinco bloques: Corte y lavado, Color,
+Alisados, Máscaras y ampollas, y Peinados.
 
 Cada renglón es así:
 
 ```html
-<li class="renglon">
-  <span class="renglon__n">Corte damas <span class="renglon__ac">secado incluido</span></span>
-  <span class="renglon__p">$ 56.800</span>
-</li>
+<li>Brushing · <span class="precio">$&nbsp;28.900*</span></li>
 ```
 
-- `renglon__n` es el nombre del servicio.
-- `renglon__ac` es la aclaración chica de abajo ("secado incluido", "sin
-  formol", "solo raíz"). Si no hace falta, se borra ese `<span>` entero.
-- `renglon__p` es el precio.
-- `<b class="ast">*</b>` es el asterisco de *"a partir de ese valor"*. Va sólo
-  en los precios que en el cartel lo tienen, y remite a la nota del final.
-- `renglon--titulo` es un renglón sin precio, que encabeza un grupo
-  (hoy, "Máscaras"). Los de abajo llevan `renglon--hija`, que los sangra.
+El asterisco es *"a partir de ese valor"* y remite a la nota del final. La línea
+chica al pie de un bloque ("Los tres, sin formol") es `bloque__nota`.
 
 Para agregar o sacar un servicio, se copia o se borra un `<li>` entero.
+
+Al pie de la sección dice *"Precios vigentes a diciembre de 2026"*. **Cada vez
+que se confirma o cambia la lista hay que actualizar ese mes**: una fecha vieja
+hace dudar de todos los precios.
 
 ## Cómo cambiar las fotos
 
 Están todas las fotos reales del salón. Para cambiar alguna, guardá la nueva
-**con el mismo nombre de archivo** y no hay que tocar el HTML.
+**con el mismo nombre de archivo** y no hay que tocar el HTML. Después corré,
+desde la raíz del repositorio, `python3 .claude/scripts/fotos_webp.py`.
 
-### El nombre del archivo ya no dice dónde aparece
+Ese paso no se puede saltear: la página muestra una copia más liviana de cada
+foto, en WebP y en dos tamaños (`trabajo-1.webp` y `trabajo-1-600.webp`), y el
+JPEG queda de respaldo para navegadores viejos. Sin correrlo, casi todos
+seguirían viendo la foto anterior.
 
-Ojo con esto: las fotos se movieron de lugar y **conservaron su nombre**.
-`hero.jpg` y `nosotros.jpg` hoy están en la galería, y las que ocupan el
-espejo del inicio y la sección "Nosotros" se llaman `trabajo-3.jpg` y
-`trabajo-6.jpg`. Guiate por la tabla de abajo, no por el nombre.
+### El nombre del archivo no dice dónde aparece
 
-### El orden de la galería no es alfabético
-
-Lo definió el cliente foto por foto. Éste es el mapa de la grilla, por fila
-y columna:
-
-| | A (izq.) | B (centro) | C (der.) |
-|---|---|---|---|
-| **Fila 1** | `trabajo-1` | `nosotros` | `hero` |
-| **Fila 2** | `trabajo-5` | `trabajo-4` | `trabajo-2` |
-| **Fila 3** | `trabajo-7` | `trabajo-9` | `trabajo-8` |
-
-Vale de 980px para arriba. Abajo de eso la grilla pasa a dos columnas y el
-orden es simplemente el del HTML.
+Guiate por esta tabla, no por el nombre. Ninguna se repite.
 
 | Archivo | Dónde aparece | Qué muestra hoy |
 |---|---|---|
-| `hero.jpg` | Galería (1C) | Peinado de cola alta, de perfil |
-| `nosotros.jpg` | Galería (1B) | Corte largo en capas, castaño oscuro |
-| `trabajo-1.jpg` | Galería (1A) | Balayage rubio sobre pelo largo |
-| `trabajo-2.jpg` | Galería (2C) | Iluminación con contorno, ondas rubias |
-| `trabajo-3.jpg` | Adentro del espejo del inicio | Color cobrizo sobre rulos |
-| `trabajo-4.jpg` | Galería (2B) | Mechas con contorno, castaño oscuro |
-| `trabajo-5.jpg` | Galería (2A) | Iluminación con contorno, rubio claro |
-| `trabajo-6.jpg` | Sección "Nosotros", a la derecha | Corte mullet corto |
-| `trabajo-7.jpg` | Galería (3A) | Corte largo en capas con reflejos |
-| `trabajo-8.jpg` | Galería (3C) | Pelo largo castaño, de espaldas |
-| `trabajo-9.jpg` | Galería (3B) | Corte en media melena con rulos |
-| `salon.jpg` | Sección "Adentro" | El local |
+| `hero.jpg` | Portada | Peinado de cola alta, de perfil |
+| `trabajo-1.jpg` | Trabajos, rubios (1) | Balayage rubio, de espaldas |
+| `trabajo-10.jpg` | Trabajos, rubios (2) | Balayage rubio dorado, de frente |
+| `trabajo-11.jpg` | Trabajos, rubios (3) | Iluminación con contorno claro |
+| `trabajo-5.jpg` | Trabajos, rubios (4) | Iluminación con contorno, rubio claro |
+| `trabajo-12.jpg` | Trabajos, castaños (1) | Mechas castañas con contorno |
+| `trabajo-8.jpg` | Trabajos, castaños (2) | Pelo largo castaño, de espaldas |
+| `trabajo-13.jpg` | Trabajos, castaños (3) | Castaño con puntas iluminadas, al aire libre |
+| `trabajo-14.jpg` | Trabajos, castaños (4) | Cobrizo sobre rulos |
+| `trabajo-7.jpg` | Trabajos, cortes (1) | Corte largo en capas con reflejos |
+| `trabajo-9.jpg` | Trabajos, cortes (2) | Corte en media melena con rulos |
+| `trabajo-6.jpg` | Trabajos, cortes (3) | Corte mullet corto |
+| `nosotros.jpg` | Trabajos, cortes (4) | Corte largo en capas, castaño oscuro |
+| `salon.jpg` | Sección "El salón" | El local |
+| `trabajo-2.jpg`, `trabajo-3.jpg`, `trabajo-4.jpg` | No se usan por ahora | |
 
-Van todas **verticales**, de 900 × 1200 px. Las únicas distintas son `hero.jpg` y
-`nosotros.jpg`, de 1000 × 1333 px, que es la misma proporción. No hace falta
-recortarlas a medida: la página las encuadra sola con `object-fit`. Si una
-queda mal encuadrada, se ajusta el `object-position` de esa sección en el
-`styles.css`.
+Van todas **verticales**, en proporción 3:4: 900 × 1200 px, salvo `hero.jpg` y
+`nosotros.jpg`, de 1000 × 1333. La
+página las encuadra sola con `object-fit`.
 
 Si cambiás una foto, cambiá también su texto alternativo (el `alt=` en el
 `index.html`), que describe lo que se ve para quien no puede verla. **Un `alt`
 que no coincide con la foto es peor que no tenerlo**, porque engaña.
 
-Son todas verticales porque el material real de una peluquería es el retrato:
+La de Mary, `mary.jpg`, es la excepción: cuadrada, de 1000 × 1000, porque se
+recorta en círculo. La cara tiene que quedar al centro.
+
+Las demás son todas verticales porque el material real de una peluquería es el retrato:
 una foto apaisada corta el pelo justo donde se ve el trabajo. La del salón
 también, porque muestra el local a lo largo.
 
@@ -183,34 +172,22 @@ es una reconstrucción. Si aparece el original del diseñador —un `.ai`, `.eps
 `.svg`—, reemplazá ese archivo con el mismo nombre y no hay que tocar nada más.
 
 Lo que sí tiene que cumplir el archivo: **SVG, fondo transparente y el dibujo
-en negro**. El pie lo invierte por CSS para que se lea claro sobre el marrón;
-la cabecera lo muestra en su negro original.
-
-El símbolo aparece **dos veces: en la cabecera y en el pie**. Arriba va a la
-izquierda del wordmark tipográfico "Closer Peluquería", con las dos palabras
-del mismo tamaño y el mismo formato: eso es texto, no una imagen.
+en negro**. Aparece en el pie, donde el CSS lo invierte para que se lea claro
+sobre el negro. En el encabezado va sólo el nombre, que es texto.
 
 `assets/img/favicon.svg` es el iconito de la pestaña y lleva **sólo la C**, sin
 la tijera: a 32 píxeles la tijera se convierte en una mancha.
 
 ## Qué quedó pendiente
 
-El primero está marcado en el `index.html` con un comentario que empieza con
-`TODO`, así se encuentra rápido. El resto está anotado sólo acá:
-
-- [ ] **Fecha de actualización de los precios.** Conviene mostrarla, para que
-      nadie llegue con una lista vieja.
 - [ ] **El logo original**, si existe: hoy está la reconstrucción vectorial.
-- [ ] **Las 5 fotos nuevas** (`nueva-1` a `nueva-5`). Van en
-      `closer/assets/img/nuevas/`. Cuando estén: `nueva-1` reemplaza la del
-      espejo del inicio, y `nueva-2` a `nueva-5` entran en la galería
-      siguiendo la regla de arriba. Se convierten a WebP antes de subirlas.
 
 ## Las reseñas
 
 Son reales, copiadas de Google palabra por palabra, y están escritas a mano en
 la sección "Reseñas" del `index.html`. Para agregar una, se copia un
-`<li class="resena">` entero y se cambian el texto, el nombre y la fecha.
+`<li class="resena">` entero y se cambian el texto y el nombre. No llevan
+fecha: un "hace 2 meses" escrito a mano queda viejo.
 
 **No se inventan ni se retocan.** Los errores de tipeo son de quien las
 escribió y se dejan como están: la propia sección dice que van sin retoques, y
@@ -223,54 +200,31 @@ solos no se leen bien.
 
 ## Las decisiones de diseño, por si alguien retoca esto más adelante
 
-**La idea.** La bio del salón dice *"cabellos que reflejan tu mejor versión"*.
-De ahí sale todo: la página está armada alrededor de un **espejo de peluquería**.
-El inicio es un espejo montado sobre un panel de pared, con una franja de luz a
-cada lado —las mismas que tiene el local de verdad, se ven en la foto del salón—
-y al cargar la página **las luces se encienden**. Es el único momento animado.
+La primera mitad (portada, misión, pilares, Mary y servicios) sigue la maqueta
+que grabó el cliente en video. El resto conserva la disposición anterior con las
+mismas tipografías y colores.
 
-Esa franja de luz vuelve, reducida a una barrita rosa, como marca de cada
-encabezado de sección, y como línea superior de los tres valores. Es el hilo que
-cose la página: si se le agregan más adornos, deja de leerse.
+**Color.** Están en `styles.css` como variables, arriba de todo. Las secciones
+son bandas planas que alternan `--arena`, `--claro`, `--cafe` y `--negro`. El
+rosa es acento: WhatsApp en "Turnos", la frase del cierre y los botones al pasar
+el mouse. El oro es para los rótulos: `--oro` sobre oscuro y `--oro-hondo` sobre
+claro, donde el otro no cumple el contraste mínimo.
 
-**Color.** La paleta la definió el cliente: beige, rosa bebé, marrón y gris,
-todos mate. Están en `styles.css` como variables, arriba de todo:
+**Tipografías.** *Instrument Serif* en los títulos, con la segunda parte en
+itálica, y *Manrope* en el resto. Están **guardadas en el proyecto**, no traídas
+de Google Fonts: carga más rápido, no le pasa datos de las visitas a un tercero
+y funciona sin internet.
 
-| Variable | Valor | Para qué |
-|---|---|---|
-| `--arena` | `#E7DED1` | el fondo de la página |
-| `--crema` | `#F3EDE4` | tarjetas y secciones claras |
-| `--cacao` | `#4A3A31` | texto, estructura y botón principal |
-| `--cacao-hondo` | `#332721` | las dos bandas oscuras |
-| `--rosa` | `#DFC1BC` | el acento suave: luces, barritas, CTA del cierre |
-| `--gris` | `#635A53` | texto secundario |
-| `--gris-tenue` | `#685E56` | etiquetas y metadatos |
+**Transiciones.** Nada se desplaza al bajar: lo que lleva la clase `aparece` se
+funde una sola vez al entrar en pantalla. Lo maneja `script.js`; sin JavaScript
+se ve todo completo.
 
-Cambiá el valor en un solo lugar y cambia en toda la página. **Ojo con aclarar
-los grises**: por encima de `#6B615A` el texto chico deja de cumplir el
-contraste mínimo de accesibilidad. Todo el texto de la página pasa WCAG AA hoy.
+**Menú y pilares.** Son `<details>`: abren y cierran aunque no haya JavaScript.
 
-**Tipografías.** *Fraunces* para los títulos y *Karla* para el texto. Fraunces
-es una serif de contraste alto pero de formas blandas: da lo femenino y cuidado
-sin caer en la serif de tapa de revista que usa todo el mundo. Su itálica es el
-acento —"reflejan", "empieza con un mensaje"— y funciona como énfasis sin
-necesidad de meter otro color. Karla sostiene el texto largo sin pelearse.
+**El botón de contacto.** "Reservar" está en el encabezado, que queda fijo en
+computadora y en celular, y se repite en la portada, Mary, "El salón", "Turnos" y
+el cierre. "Turnos" suma la agenda online.
 
-Las dos están **guardadas en el proyecto** (`assets/fuentes/`), no traídas de
-Google Fonts. Así la página carga más rápido, no le pasa datos de las visitas a
-un tercero, y funciona con doble clic aunque no haya internet.
-
-**Sin numerar.** Los servicios y los valores no llevan `01 / 02 / 03`. Numerar
-sirve cuando el orden significa algo —un proceso, una cronología—, y acá no:
-los servicios y los valores son simultáneos. Numerarlos sería decorar.
-
-**El botón de contacto.** Es el elemento más importante y por eso WhatsApp está
-en la cabecera, en el inicio, en "Servicios" (el de consulta), en "Turnos" y en
-el cierre. En celulares el de la cabecera se oculta, y hay una barra fija abajo
-que aparece apenas se pasa el inicio. El del cierre va en rosa sobre el marrón,
-que es el único lugar donde el acento suave se usa en grande.
-
-**Accesibilidad.** La página se puede recorrer entera con el teclado (el foco se
-ve), todas las fotos tienen texto alternativo, el contraste de todo el texto
-cumple WCAG AA, y si alguien tiene activada la opción del sistema de "reducir
+**Accesibilidad.** La página se recorre con el teclado (el foco se ve), todas las
+fotos tienen texto alternativo y, si alguien tiene activada la opción de "reducir
 movimiento", no se mueve nada.

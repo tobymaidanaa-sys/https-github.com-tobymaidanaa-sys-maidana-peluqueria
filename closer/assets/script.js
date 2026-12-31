@@ -1,50 +1,56 @@
 /* ============================================================
    CLOSER PELUQUERÍA — lo poco que se mueve.
 
-   La página es HTML y CSS. Este archivo hace tres cosas y nada más:
-   marcar la cabecera cuando se scrollea, mostrar la barra de turno en
-   celulares una vez que pasa el inicio, y poner el año en el pie.
+   Pone el año en el pie, le da fondo al encabezado al bajar, cierra el
+   menú y hace aparecer cada bloque con un fundido corto, sin moverlo.
 
-   El gesto del inicio (las luces del espejo encendiéndose) es CSS puro:
-   no depende de este archivo.
+   La clase "js" es la que permite ocultar los bloques antes de que
+   aparezcan. Sin JavaScript no se agrega, y todo se ve completo.
    ============================================================ */
 (function () {
   "use strict";
 
-  var cabecera = document.getElementById("cabecera");
-  var barra    = document.getElementById("barra");
-  var inicio   = document.getElementById("inicio");
-  var anio     = document.getElementById("anio");
+  var anio = document.getElementById("anio");
+  if (anio) anio.textContent = new Date().getFullYear();
 
-  /* El año del copyright, para no tener que tocarlo cada enero */
-  if (anio) {
-    anio.textContent = new Date().getFullYear();
+  /* El menú se cierra al elegir una sección, con Escape o tocando afuera */
+  var menu = document.getElementById("menu");
+  if (menu) {
+    menu.querySelectorAll("a").forEach(function (a) {
+      a.addEventListener("click", function () { menu.open = false; });
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && menu.open) {
+        menu.open = false;
+        var boton = menu.querySelector("summary");
+        if (boton) boton.focus();
+      }
+    });
+    document.addEventListener("click", function (e) {
+      if (menu.open && !menu.contains(e.target)) menu.open = false;
+    });
   }
 
-  /* La cabecera se despega del fondo apenas se scrollea, y un poco más
-     abajo se achica. Son dos umbrales distintos a propósito: el borde
-     tiene que aparecer enseguida, pero encoger a los 12px se siente un
-     temblor. El achique en sí es CSS. */
-  if (cabecera) {
-    var marcarCabecera = function () {
-      var y = window.scrollY;
-      cabecera.classList.toggle("esta-abajo", y > 12);
-      cabecera.classList.toggle("esta-chica", y > 60);
+  if (!("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("js");
+
+  var barra = document.getElementById("barra");
+  if (barra) {
+    var encabezado = function () {
+      barra.classList.toggle("solida", window.scrollY > 40);
     };
-    marcarCabecera();
-    window.addEventListener("scroll", marcarCabecera, { passive: true });
+    window.addEventListener("scroll", encabezado, { passive: true });
+    encabezado();
   }
 
-  /* La barra de turno aparece cuando el inicio sale de pantalla.
-     Con IntersectionObserver, que no cuesta nada; si el navegador no
-     lo tiene, la barra queda visible y listo. */
-  if (barra && inicio) {
-    if ("IntersectionObserver" in window) {
-      new IntersectionObserver(function (entradas) {
-        barra.classList.toggle("se-ve", !entradas[0].isIntersecting);
-      }, { rootMargin: "-70px 0px 0px 0px" }).observe(inicio);
-    } else {
-      barra.classList.add("se-ve");
-    }
-  }
+  /* Cada bloque aparece una sola vez */
+  var ver = new IntersectionObserver(function (entradas) {
+    entradas.forEach(function (e) {
+      if (e.isIntersecting) {
+        e.target.classList.add("visible");
+        ver.unobserve(e.target);
+      }
+    });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll(".aparece").forEach(function (el) { ver.observe(el); });
 })();
