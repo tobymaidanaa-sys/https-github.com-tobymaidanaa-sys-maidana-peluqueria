@@ -8,7 +8,8 @@ index.html
 assets/
   styles.css
   script.js
-  img/            placeholders — reemplazar por fotos reales
+  img/            favicon, imagen para compartir y placeholders
+                  (reemplazar los placeholders por fotos reales)
 ```
 
 ## Verla
@@ -21,7 +22,7 @@ npx http-server -p 8080
 
 ## Reemplazar las fotos
 
-Los archivos de `assets/img/` son placeholders generados. Poné las fotos
+Los archivos de la tabla, en `assets/img/`, son placeholders generados. Poné las fotos
 reales con **el mismo nombre** y listo — no hay que tocar el HTML.
 
 | Archivo | Dónde aparece | Medida sugerida |
@@ -45,6 +46,24 @@ Si algo de esto cambia, se edita a mano en `index.html`:
 - **Instagram** — [@maidanapeluqueria](https://instagram.com/maidanapeluqueria)
 - **Mapa** — iframe de Google Maps, sin API key
 
+El teléfono, la dirección, el horario y el Instagram están también en los
+**datos para Google**: el bloque `application/ld+json` del `<head>`. No se ven
+en la página, así que es fácil olvidarlos: si cambia uno, cambialo ahí también.
+El horario va en formato de 24 h (`11:00`, `19:00`) y los días en inglés.
+
+## Favicon e imagen para compartir
+
+- `assets/img/favicon.svg` es el iconito de la pestaña: el anillo del logo con
+  la M.
+- `assets/img/og.jpg` (1200 × 630) es la que aparece al mandar el link por
+  WhatsApp o redes. Lleva el logo, la frase del hero y la dirección. **Es una
+  imagen armada, no se actualiza sola**: si cambia alguno de los dos textos,
+  hay que rehacerla.
+
+La imagen para compartir **todavía no está activada**: necesita la dirección
+web completa. Cuando la página esté publicada, buscá `TODO` en `index.html`,
+reemplazá `DIRECCION` por la dirección real y sacá ese bloque del comentario.
+
 ## Decisiones de diseño
 
 **Tipografía.** Bodoni Moda para los títulos, Jost para el texto. Bodoni es
@@ -53,7 +72,7 @@ Didot + Futura es un pareo clásico de revista, y ubica al salón en el mundo
 editorial en vez del de peluquería de barrio. Se cargan desde Google Fonts.
 
 **Color.** Negro (`#0A0A0A`) y blanco roto (`#EBEBE9`). El degradado del logo
-(naranja → rosa → violeta) aparece en cuatro lugares y en ninguno más: el
+(naranja → rosa → violeta) aparece en cuatro lugares de la página y en ninguno más: el
 anillo del logo, la raya del hero, el botón de WhatsApp y el guioncito que
 encabeza cada sección. Concentrarlo es lo que hace que el botón de WhatsApp
 sea lo más visible de la página, que es el objetivo del sitio.
@@ -77,6 +96,8 @@ ni los fundidos.
 ## Pendiente
 
 - Fotos reales (ver arriba).
-- Favicon.
+- Con la dirección publicada: activar la imagen para compartir (ver arriba),
+  sumar `canonical`, `robots.txt` y `sitemap.xml`, y agregar `url` e `image` a
+  los datos para Google. `closer/` ya lo tiene hecho y sirve de modelo.
 - Si el salón tiene Google Business, conviene cambiar el iframe del mapa
   por el embed de la ficha, que muestra reseñas y horario.

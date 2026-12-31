@@ -10,12 +10,51 @@
 <meta property="og:title" content="Maidana Peluquería — Salón de autor en Palermo Soho">
 <meta property="og:description" content="Corte, color, tratamientos, peinados y uñas en Gorriti 5253. Martes a sábado, de 11 a 19 h.">
 <meta property="og:locale" content="es_AR">
+<!-- TODO: imagen para compartir. Ya está hecha (assets/img/og.jpg), pero WhatsApp
+     e Instagram piden la dirección web completa. Cuando la página esté
+     publicada, reemplazar DIRECCION y sacar este bloque del comentario:
+<meta property="og:image" content="https://DIRECCION/assets/img/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Maidana Peluquería: un corte que te queda a vos, no a la temporada. Gorriti 5253, Palermo Soho.">
+<meta name="twitter:card" content="summary_large_image">
+-->
 <meta name="theme-color" content="#0A0A0A">
+
+<!-- El iconito de la pestaña: el anillo del logo con la M. -->
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
+
+<!-- Datos del negocio para Google. No se ven en la página.
+     Si cambian el horario, el teléfono o la dirección, se cambian también acá. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "Maidana Peluquería",
+  "telephone": "+5491160227232",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Gorriti 5253",
+    "addressLocality": "CABA",
+    "addressCountry": "AR"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "11:00",
+      "closes": "19:00"
+    }
+  ],
+  "sameAs": ["https://instagram.com/maidanapeluqueria"]
+}
+</script>
 </head>
 <body>
 
